@@ -56,6 +56,7 @@
 
 - RimWorld 1.7 소스에서 \`GenStep_ScatterLumpsMineable.ChooseThingDef()\`가 보호된 가상 메서드이며 \`forcedDefToScatter\`, \`maxValue\`, \`mineableScatterCommonality\`를 사용함을 확인했다.
 - 광석별 가중치는 해당 메서드의 지도 생성 선택에만 적용하도록 구성했다.
+- 1.1.3에서 가중치 패치가 원본 후보·제한 조건을 유지하도록 바닐라 메서드 본문을 대조해 수정했다.
 - 실제 로컬 빌드와 게임 내 테스트는 아직 수행하지 않았다.
 
 ## 7. 이어서 작업할 때

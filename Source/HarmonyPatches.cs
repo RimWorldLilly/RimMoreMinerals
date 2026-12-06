@@ -19,7 +19,6 @@ namespace MineraisEMeteoros
         {
             Harmony harmony = new Harmony("antonio.mineraisemeteoros");
             harmony.PatchAll(Assembly.GetExecutingAssembly());
-            OreWeightSettings.EnsureInitialized();
             AplicarModoDoMeteoro();
         }
 
@@ -54,9 +53,9 @@ namespace MineraisEMeteoros
         }
     }
 
-    // Replaces only the ore candidate weight used by map lump generation.
-    // Forced defs, maxValue filtering, and the game's full Def candidate pool
-    // retain the original method's behavior. ThingDef fields are never changed.
+    // Mirrors RimWorld 1.7 ChooseThingDef: same AllDefs pool, null-building
+    // exclusion, maxValue check, forced-def bypass, and weighted fallback.
+    // Only mineableScatterCommonality is substituted.
     [HarmonyPatch(typeof(GenStep_ScatterLumpsMineable), "ChooseThingDef")]
     public static class Patch_PesoIndividualDosMinerios
     {
@@ -71,18 +70,20 @@ namespace MineraisEMeteoros
 
             __result = DefDatabase<ThingDef>.AllDefs.RandomElementByWeightWithFallback(delegate(ThingDef d)
             {
-                if (d.building == null) return 0f;
-                if (d.building.mineableThing != null && d.building.mineableThing.BaseMarketValue > __instance.maxValue)
+                if (d.building == null)
                     return 0f;
 
-                float original = d.building.mineableScatterCommonality;
-                // MineableThing identifies the actual mineable resource Def.
-                // Do not require isResourceRock: some valid ore Defs (including
-                // modded resources) do not set that auxiliary flag.
+                if (d.building.mineableThing != null
+                    && d.building.mineableThing.BaseMarketValue > __instance.maxValue)
+                    return 0f;
+
                 if (d.building.mineableThing != null)
-                    return OreWeightSettings.GetWeight(d.defName);
-                return original;
+                    return OreWeightSettings.GetWeight(
+                        d.defName, d.building.mineableScatterCommonality);
+
+                return d.building.mineableScatterCommonality;
             }, null);
+
             return false;
         }
     }

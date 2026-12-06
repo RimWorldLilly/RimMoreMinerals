@@ -3,7 +3,7 @@
   <name>RimMoreMinerals</name>
   <author>Antonio</author>
   <packageId>Antonio.MineraisEMeteoros</packageId>
-  <modVersion IgnoreIfNoMatchingField="True">1.0.2</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.3</modVersion>
   <supportedVersions>
     <li>1.6</li>
     <li>1.7</li>
@@ -28,7 +28,7 @@
 
 MAP GENERATION - only affects new saves
 
-- More ore on the map. The ore deposits placed while a map is generated are made more numerous (default +25%, adjustable up to +200%). The ratio between ores and the variation by terrain are left exactly as the game intends - only the amount goes up. This applies only to maps generated after the mod is enabled; a map that already exists is not changed.
+- More ore on the map. The ore deposits placed while a map is generated are made more numerous (default +25%, adjustable up to +1000%). The ratio between ores and the variation by terrain are left exactly as the game intends - only the amount goes up. This applies only to maps generated after the mod is enabled; a map that already exists is not changed.
 
 METEORITE SYSTEM - works on any save, including an ongoing one
 

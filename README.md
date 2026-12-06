@@ -1,74 +1,51 @@
 # RimMoreMinerals
 
-An **easy-mode** quality-of-life mod for **RimWorld 1.6** that hands the player
-more ore, in two independent ways — without rebalancing the ratio between ores
-or touching the game's terrain scaling.
+**RimWorld 1.7용 빌드 환경으로 관리되는 쉬운 난이도의 편의성 모드**입니다. 지도 생성 시 광석 매장량을 늘리고, 운석 발생 주기와 운석의 광석·형태를 설정할 수 있습니다.
 
-It adds no items, buildings or research and does not redeclare any of the
-game's defs, so it stays compatible with mods that change rocks, ores or
-events. Everything is adjustable in **Options → Mod settings → RimMoreMinerals**.
+기존 PackageId `Antonio.MineraisEMeteoros`는 설정 호환성을 위해 유지합니다.
 
-## Map generation — new saves only
+## 기능
 
-| Feature | Effect | Default |
+### 지도 생성 — 새로 생성되는 지도에만 적용
+
+| 기능 | 효과 | 기본값 |
 |---|---|---|
-| **More ore on the map** | The ore deposits placed while a map is generated are made more numerous. The ratio between ores and the per-terrain variation stay as the game intends — only the amount goes up. | +25% (adjustable to +200%) |
+| 지도 광석 증가 | 광석 종류별 비율과 지형별 차이는 유지하면서 광맥 수량만 증가 | +25% (최대 +200%) |
 
-This changes only maps **generated after the mod is enabled**. A map that
-already exists in your save is not affected.
+이미 생성된 지도에는 소급 적용되지 않습니다.
 
-## Meteorite system — works on any save
+### 운석 시스템 — 진행 중인 세이브에도 적용
 
-| Feature | Effect | Default |
+| 기능 | 효과 | 기본값 |
 |---|---|---|
-| **Fixed interval** | The meteorite impact is removed from the storyteller's miscellaneous-event pool — where making it more frequent only made every other event rarer — and falls on its own clock. | every 15–30 days |
-| **Always ore** | In vanilla, 40% of meteorites are a lump of plain stone. Here every meteorite carries ore, drawn with the game's own relative frequencies (steel common, plasteel rare). | on |
-| **Shape by rarity** | Instead of 8–20 irregular blocks, the meteorite lands in one of three shapes: a 5-block cross (uranium, plasteel, gold), a 3×3 block (compacted machinery, silver, jade), or a 13-block star (steel). | on, 90% |
+| 고정 간격 | 스토리텔러의 기타 사건 가중치 경쟁에서 운석을 제외하고 독립 타이머로 발생 | 15~30일 |
+| 항상 광석 | 일반 돌 운석 대신 게임의 상대 출현 빈도에 따라 광석 운석 발생 | 켜짐 |
+| 희귀도별 형태 | 광석 종류에 따라 십자 5개 / 3×3 9개 / 별 모양 13개 중 하나로 생성 | 켜짐, 일치 형태 90% |
 
-These take effect **immediately**, including in an ongoing game. Each option can
-be turned off independently.
+설정은 모드 옵션에서 변경할 수 있으며 운석 관련 설정은 진행 중인 게임에도 적용됩니다.
 
-## Compatibility
+## 한국어 지원
 
-- **RimWorld 1.6**, single-player.
-- Requires **[Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077)**.
-- All four DLCs supported but not required.
-- Safe to add to, or remove from, an ongoing save (no custom defs or things are
-  left behind).
-- Works alongside mods that add their own ores: modded ores are picked up by the
-  meteorite roll automatically, weighted by their scatter commonality.
+한국어 번역은 `Languages/Korean/Keyed/MineralsAndMeteorites.xml`에 포함되어 있습니다. 설정 화면의 모든 항목과 설명을 한국어로 표시합니다. 다른 언어 파일과 번역 키를 동기화해 주세요.
 
-## Languages
+## 호환성 및 의존성
 
-English, German, Spanish, French, Italian, Portuguese (Brazil), Russian,
-Japanese, Korean and Simplified Chinese. The base language is English.
+- Harmony 필요: [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077)
+- PackageId: `Antonio.MineraisEMeteoros`
+- 기존 저장 설정 키를 유지합니다.
+- 게임 버전별 Harmony 패치 대상 메서드의 존재 및 시그니처 확인이 필요합니다.
 
-## How it works
+## 소스 빌드
 
-The mod is code only — no XML defs. It uses Harmony to postfix three vanilla
-methods and adds one `GameComponent` as the meteorite timer:
+모드 루트의 `Build.bat`을 실행합니다. .NET SDK 10과 RimWorld 1.7 설치 파일이 필요합니다.
 
-- `GenStep_RocksFromGrid.GetResourceBlotchesPer10KCellsForMap` — multiplies the
-  ore blotch count, keeping terrain scaling and "no minerals" maps intact.
-- `ThingSetMaker_Meteorite.FindRandomMineableDef` — swaps a plain-stone
-  meteorite for ore, weighted by `mineableScatterCommonality`.
-- `ThingSetMaker_Meteorite.Generate` — sets the block count that decides the
-  shape; the game's own radial placement does the rest.
-- `MineraisStartup` zeroes the `MeteoriteImpact` `baseChance` so the event
-  leaves the Misc pool; `MeteoroAgendado` (a `GameComponent`) fires the vanilla
-  incident on the configured interval.
+- 프로젝트: `Source/MineraisEMeteoros.csproj`
+- 결과물: `Assemblies/MineraisEMeteoros.dll`
+- RimWorld 참조: 게임 루트의 `Assembly-CSharp.dll`, `UnityStubs.dll`
+- Harmony 참조: Steam Workshop `2009463077/1.7/Assemblies/0Harmony.dll`
 
-Full source is in [`Source/`](Source/). The internal package id remains
-`Antonio.MineraisEMeteoros` (the project's original name) so existing configs
-keep working.
+경로는 모드 폴더를 기준으로 상대경로 계산하며 개인 PC의 드라이브 문자를 하드코딩하지 않습니다. 자세한 공통 규칙은 [RimWorldModBase README.MD](https://github.com/RimWorldLilly/RimWorldModBase/blob/master/README.MD)를 참고하세요.
 
-## Building from source
+## 라이선스
 
-Requires a C# compiler (e.g. the Roslyn compiler from Visual Studio Build Tools)
-and a RimWorld 1.6 install for the reference assemblies. Compile `Source/*.cs`
-against `RimWorldWin64_Data/Managed/*.dll` and `0Harmony.dll`, output to
-`Assemblies/MineraisEMeteoros.dll`.
-
-## License
-
-[MIT](LICENSE). Translations and pull requests welcome.
+MIT. 자세한 내용은 [LICENSE](LICENSE)를 확인하세요.

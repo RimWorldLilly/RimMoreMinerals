@@ -76,7 +76,10 @@ namespace MineraisEMeteoros
                     return 0f;
 
                 float original = d.building.mineableScatterCommonality;
-                if (d.building.isResourceRock && d.building.mineableThing != null)
+                // MineableThing identifies the actual mineable resource Def.
+                // Do not require isResourceRock: some valid ore Defs (including
+                // modded resources) do not set that auxiliary flag.
+                if (d.building.mineableThing != null)
                     return OreWeightSettings.GetWeight(d.defName);
                 return original;
             }, null);

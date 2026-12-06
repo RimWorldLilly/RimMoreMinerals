@@ -5,11 +5,6 @@ using Verse;
 
 namespace MineraisEMeteoros
 {
-    /// <summary>
-    /// Per-ore weights used only by GenStep_ScatterLumpsMineable.
-    /// The original ThingDef values are read after all Defs have loaded and are
-    /// never modified, so meteorite selection and other mods keep their values.
-    /// </summary>
     public static class OreWeightSettings
     {
         private static readonly Dictionary<string, float> OriginalWeights = new Dictionary<string, float>();
@@ -20,25 +15,30 @@ namespace MineraisEMeteoros
             get
             {
                 EnsureInitialized();
-                return oreDefs;
+                return oreDefs ?? new List<ThingDef>();
             }
         }
 
         public static void EnsureInitialized()
         {
             if (oreDefs != null) return;
+            List<ThingDef> allDefs = DefDatabase<ThingDef>.AllDefsListForReading;
+            // Mod constructors may run before DefDatabase has finished loading.
+            // Never cache an empty result; retry from startup/settings UI.
+            if (allDefs == null || allDefs.Count == 0) return;
 
-            oreDefs = DefDatabase<ThingDef>.AllDefsListForReading
-                .Where(d => d.building != null && d.building.isResourceRock && d.building.mineableThing != null)
+            List<ThingDef> found = allDefs
+                .Where(d => d.building != null && d.building.mineableThing != null)
                 .OrderBy(d => d.label)
                 .ThenBy(d => d.defName)
                 .ToList();
+            if (found.Count == 0) return;
 
+            oreDefs = found;
             for (int i = 0; i < oreDefs.Count; i++)
-            {
-                ThingDef def = oreDefs[i];
-                OriginalWeights[def.defName] = def.building.mineableScatterCommonality;
-            }
+                OriginalWeights[oreDefs[i].defName] = oreDefs[i].building.mineableScatterCommonality;
+
+            Log.Message("[RimMoreMinerals] Loaded " + oreDefs.Count + " mineable ore/resource definitions for individual weight settings.");
         }
 
         public static float OriginalWeight(string defName)
@@ -54,25 +54,19 @@ namespace MineraisEMeteoros
             if (settings != null)
             {
                 float value;
-                if (settings.oreWeights.TryGetValue(defName, out value))
-                    return value;
+                if (settings.oreWeights.TryGetValue(defName, out value)) return value;
             }
             return OriginalWeight(defName);
         }
 
         public static void RestoreDefaults()
         {
-            if (MineraisMod.Settings != null)
-                MineraisMod.Settings.oreWeights.Clear();
+            if (MineraisMod.Settings != null) MineraisMod.Settings.oreWeights.Clear();
         }
 
         public static void CaptureDefaults()
         {
             EnsureInitialized();
-            if (MineraisMod.Settings == null) return;
-
-            // Existing saved values are retained. Newly installed ore Defs simply
-            // fall back to their current original Def value until edited.
         }
     }
 }

@@ -31,14 +31,6 @@ namespace MineraisEMeteoros
             Scribe_Values.Look(ref soMeteoroDeMinerio, "soMeteoroDeMinerio", true);
             Scribe_Values.Look(ref formatoPorRaridade, "formatoPorRaridade", true);
             Scribe_Values.Look(ref chanceFormatoPrincipal, "chanceFormatoPrincipal", 0.90f);
-            if (Scribe.mode == LoadSaveMode.Saving)
-            {
-                savedOreNames = new List<string>(oreWeights.Keys);
-                savedOreWeights = new List<float>();
-                for (int i = 0; i < savedOreNames.Count; i++)
-                    savedOreWeights.Add(oreWeights[savedOreNames[i]]);
-            }
-
             Scribe_Collections.Look(ref savedOreNames, "oreWeightDefNames", LookMode.Value);
             Scribe_Collections.Look(ref savedOreWeights, "oreWeightValues", LookMode.Value);
 
@@ -54,6 +46,13 @@ namespace MineraisEMeteoros
                             oreWeights[savedOreNames[i]] = Mathf.Max(0f, savedOreWeights[i]);
                     }
                 }
+            }
+            else if (Scribe.mode == LoadSaveMode.Saving)
+            {
+                savedOreNames = new List<string>(oreWeights.Keys);
+                savedOreWeights = new List<float>();
+                for (int i = 0; i < savedOreNames.Count; i++)
+                    savedOreWeights.Add(oreWeights[savedOreNames[i]]);
             }
         }
     }
@@ -113,10 +112,7 @@ namespace MineraisEMeteoros
             list.Label("MEM_IndividualOreWeightsDesc".Translate());
             Rect resetRect = list.GetRect(28f);
             if (Widgets.ButtonText(resetRect, "MEM_RestoreOreWeights".Translate()))
-            {
                 OreWeightSettings.RestoreDefaults();
-                oreWeightBuffers.Clear();
-            }
 
             List<ThingDef> defs = OreWeightSettings.OreDefs;
             for (int i = 0; i < defs.Count; i++)

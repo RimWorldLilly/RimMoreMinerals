@@ -13,7 +13,7 @@
 - GitHub: https://github.com/RimWorldLilly/RimMoreMinerals
 - 대상 게임: RimWorld 1.7 빌드 환경
 - 의존성: Harmony (`brrainz.harmony`)
-- 주요 기능: 새로 생성하는 지도에서 광맥 생성량 조절, 운석 발생 주기 및 운석의 광석·형태 설정
+- 주요 기능: 새로 생성하는 지도에서 광맥 생성량 조절(기본 +25%, 최대 +1000%), 운석 발생 주기 및 운석의 광석·형태 설정
 
 ## 2. 주요 파일
 
@@ -34,7 +34,7 @@
 
 - `Patch_QuantidadeDeMinerio`가 `GenStep_RocksFromGrid.GetResourceBlotchesPer10KCellsForMap` 반환값에 설정 배율을 곱한다.
 - 이미 생성된 지도에는 적용되지 않는다.
-- 기본 배율은 1.25배이며 설정 UI에서 1~3배 범위로 조절한다.
+- 기본 배율은 1.25배(+25%)이며 설정 UI에서 1~11배 범위로 조절한다. 최댓값 11배는 바닐라 기준 광석 생성량 +1000%를 의미한다.
 
 ### 운석 발생 주기
 

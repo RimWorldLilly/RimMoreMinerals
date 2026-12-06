@@ -2,11 +2,11 @@
 <LanguageData>
   <MEM_SettingsCategory>RimMoreMinerals</MEM_SettingsCategory>
   <MEM_OreDensityLabel>지도의 광석: 기본보다 +{0}%</MEM_OreDensityLabel>
-  <MEM_OreDensityDesc>변경 이후에 생성되는 지도에만 적용됩니다. 이미 생성된 지도는 바뀌지 않습니다.</MEM_OreDensityDesc>
+  <MEM_OreDensityDesc>광맥의 개수를 조절합니다(광맥 하나의 채굴량은 바꾸지 않습니다). 새로 생성하는 지도에만 적용됩니다.</MEM_OreDensityDesc>
   <MEM_IndividualOreWeightsTitle>광석별 출현 가중치</MEM_IndividualOreWeightsTitle>
-  <MEM_IndividualOreWeightsDesc>게임에 설정된 원래 값을 자동으로 불러옵니다. 숫자를 직접 수정하세요. 0으로 설정하면 지도 생성 시 해당 광석이 나오지 않습니다. 백분율이 아닌 상대 가중치이며, 새로 생성하는 지도에만 적용됩니다.</MEM_IndividualOreWeightsDesc>
+  <MEM_IndividualOreWeightsDesc>게임과 활성 모드의 Def에 설정된 원본 mineableScatterCommonality 값을 자동으로 불러옵니다. 숫자를 직접 수정하세요. 백분율이 아닌 상대 선택 가중치입니다. 0으로 설정하면 일반 지도 광맥 생성에서 해당 광석이 선택되지 않습니다. 새로 생성하는 지도에만 적용됩니다.</MEM_IndividualOreWeightsDesc>
   <MEM_RestoreOreWeights>광석별 원래 가중치 복원</MEM_RestoreOreWeights>
-  <MEM_NoMineableDefsFound>광석 자원 정의를 찾지 못했습니다. Def 로딩 후 게임 로그를 확인하세요.</MEM_NoMineableDefsFound>
+  <MEM_NoMineableDefsFound>채굴 가능한 자원 Def를 찾지 못했습니다. Def 로딩이 끝난 뒤 게임 로그를 확인하세요.</MEM_NoMineableDefsFound>
   <MEM_MeteoriteFixedInterval>운석을 고정 간격으로 발생 (무작위 사건 목록에서 제외)</MEM_MeteoriteFixedInterval>
   <MEM_MeteoriteFixedIntervalTip>켜면 운석 충돌이 스토리텔러의 기타 사건 목록에서 빠져 다른 사건의 차례를 빼앗지 않고, 아래 간격에 따라 단독으로 떨어집니다. 끄면 게임 본래의 빈도로 사건 목록에서 다시 경쟁합니다.</MEM_MeteoriteFixedIntervalTip>
   <MEM_MeteoriteIntervalLabel>운석 간격: {0}~{1}일</MEM_MeteoriteIntervalLabel>

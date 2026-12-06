@@ -2,7 +2,11 @@
 <LanguageData>
   <MEM_SettingsCategory>RimMoreMinerals</MEM_SettingsCategory>
   <MEM_OreDensityLabel>Erz auf der Karte: +{0}% gegenüber normal</MEM_OreDensityLabel>
-  <MEM_OreDensityDesc>Wirkt sich nur auf Karten aus, die nach der Änderung erzeugt werden - eine bestehende Karte wird nicht verändert.</MEM_OreDensityDesc>
+  <MEM_OreDensityDesc>Ändert die Anzahl der Erzadern, nicht den Ertrag einer einzelnen Ader. Wirkt nur auf neu erzeugte Karten.</MEM_OreDensityDesc>
+  <MEM_IndividualOreWeightsTitle>Individuelle Erz-Auswahlgewichte</MEM_IndividualOreWeightsTitle>
+  <MEM_IndividualOreWeightsDesc>Die ursprünglichen mineableScatterCommonality-Werte aus dem Spiel und aktiven Mods werden automatisch geladen. Bearbeite den Zahlenwert direkt. Dies sind relative Gewichte, keine Prozentwerte. Bei 0 wird diese Ressource bei der normalen Erzader-Generierung nicht ausgewählt. Gilt nur für neu erzeugte Karten.</MEM_IndividualOreWeightsDesc>
+  <MEM_RestoreOreWeights>Ursprüngliche Erzgewichte wiederherstellen</MEM_RestoreOreWeights>
+  <MEM_NoMineableDefsFound>Keine abbaubaren Ressourcendefinitionen gefunden. Prüfe das Spielprotokoll nach dem Laden der Defs.</MEM_NoMineableDefsFound>
   <MEM_MeteoriteFixedInterval>Meteoriten in festem Intervall (außerhalb des Zufallsereignis-Pools)</MEM_MeteoriteFixedInterval>
   <MEM_MeteoriteFixedIntervalTip>Wenn aktiv, verlässt der Meteoriteneinschlag die Liste der sonstigen Ereignisse des Erzählers und nimmt so keinem anderen Ereignis mehr den Platz weg; er fällt eigenständig im unten eingestellten Intervall. Wenn deaktiviert, konkurriert er wieder mit der ursprünglichen Häufigkeit des Spiels im Ereignis-Pool.</MEM_MeteoriteFixedIntervalTip>
   <MEM_MeteoriteIntervalLabel>Abstand zwischen Meteoriten: {0} bis {1} Tage</MEM_MeteoriteIntervalLabel>

@@ -2,7 +2,11 @@
 <LanguageData>
   <MEM_SettingsCategory>RimMoreMinerals</MEM_SettingsCategory>
   <MEM_OreDensityLabel>Minerale sulla mappa: +{0}% rispetto al normale</MEM_OreDensityLabel>
-  <MEM_OreDensityDesc>Ha effetto solo sulle mappe generate dopo la modifica; una mappa già creata non viene toccata.</MEM_OreDensityDesc>
+  <MEM_OreDensityDesc>Modifica il numero di filoni generati, non la resa di ogni singolo filone. Vale solo per le nuove mappe.</MEM_OreDensityDesc>
+  <MEM_IndividualOreWeightsTitle>Pesi di comparsa dei singoli minerali</MEM_IndividualOreWeightsTitle>
+  <MEM_IndividualOreWeightsDesc>I valori originali mineableScatterCommonality dei Def del gioco e delle mod attive vengono caricati automaticamente. Modifica direttamente il numero. Sono pesi relativi, non percentuali. Il valore 0 impedisce la selezione di quella risorsa durante la normale generazione dei filoni. Vale solo per le nuove mappe.</MEM_IndividualOreWeightsDesc>
+  <MEM_RestoreOreWeights>Ripristina i pesi originali dei minerali</MEM_RestoreOreWeights>
+  <MEM_NoMineableDefsFound>Nessuna definizione di risorsa estraibile trovata. Controlla il log del gioco dopo il caricamento dei Def.</MEM_NoMineableDefsFound>
   <MEM_MeteoriteFixedInterval>Meteoriti a intervallo fisso (fuori dall'elenco degli eventi casuali)</MEM_MeteoriteFixedInterval>
   <MEM_MeteoriteFixedIntervalTip>Se attivo, l'impatto di meteorite esce dall'elenco degli eventi vari del narratore, così non ruba più il turno agli altri eventi, e cade per conto suo all'intervallo indicato sotto. Se disattivato, torna a competere nell'elenco degli eventi con la frequenza originale del gioco.</MEM_MeteoriteFixedIntervalTip>
   <MEM_MeteoriteIntervalLabel>Intervallo tra i meteoriti: da {0} a {1} giorni</MEM_MeteoriteIntervalLabel>

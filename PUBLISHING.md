@@ -1,89 +1,50 @@
 # Publishing checklist
 
-This file is for the author. It is not needed by players and can be left out of
-the Steam upload (it does no harm if included).
+Author-facing checklist for preparing the **RimMoreMinerals** folder for a public release.
 
-The in-game / Workshop name is **RimMoreMinerals**. The internal `packageId`
-stays `Antonio.MineraisEMeteoros` (the project's original name) and must not
-change once published.
+The published PackageId is `Antonio.MineraisEMeteoros`. Do not change it: existing mod settings and saves depend on this identity.
 
-## 1. Folder contents
+## 1. Files to verify before upload
 
-A publishable RimWorld mod folder needs:
+- `About/About.xml`: correct name, PackageId, version, supported game versions, Harmony dependency and player-facing description.
+- `Assemblies/MineraisEMeteoros.dll`: rebuild from the current source for the target RimWorld version before publishing. Do not assume a previously committed DLL contains the latest code.
+- `Languages/`: all 10 language files contain the same setting keys.
+- `README.md`, `CHANGELOG.txt`, `CHANGELOG.md`: reflect the release being uploaded.
+- `LICENSE`: MIT license.
+- `About/Preview.png`: recommended Workshop preview image.
 
-```
-RimMoreMinerals/
-├── About/
-│   ├── About.xml            (done)
-│   └── Preview.png          (ADD THIS — see below)
-├── Assemblies/
-│   └── MineraisEMeteoros.dll (done, built against RimWorld 1.6)
-├── Languages/               (done — 10 languages)
-├── Source/                  (optional to ship; fine to keep, it is MIT)
-├── LICENSE                  (done)
-├── README.md               (done)
-└── CHANGELOG.md             (done)
-```
+### Preview.png
 
-### Preview.png (required for a good Workshop page)
+- Place at `About/Preview.png`.
+- Steam limit: 1 MB; PNG or JPG. Recommended 640×360 or larger with a 16:9 ratio.
+- Use a clear title and ore/meteorite theme. Avoid screenshots cluttered with unrelated mod UI.
 
-- Put it at `About/Preview.png`.
-- Steam limit: **1 MB max**, PNG or JPG. Recommended size **640×360** or larger
-  with a 16:9-ish ratio; it is shown as the mod's thumbnail and header image.
-- Keep it clean: mod title, maybe a meteorite / ore motif. No RimWorld
-  screenshots that contain other mods' UI if you want to avoid confusion.
-- No in-game assets are required; a simple text-on-background image is fine.
+## 2. Build and test
 
-## 2. Steam Workshop upload
+1. Build from the mod root using `Build.bat`.
+2. Confirm that the source project targets the intended game version and uses the current game-root `Assembly-CSharp.dll`, `UnityStubs.dll` and Harmony 3.0 reference.
+3. Test the mod with a clean set of settings and with an existing settings file.
+4. Open Options → Mod settings → RimMoreMinerals. Confirm that the top density slider displays +25% by default and ranges up to +1000%.
+5. Confirm that the individual mineable list loads, values match the active Defs, edits persist after restart, and restoring weights returns to the original values.
+6. Generate a new map and verify both the total number of ore-lump placements and the distribution of mineable resources. Existing maps are not changed.
+7. Verify meteorite interval, ore-only option and shape option independently. Individual map ore weights must not affect meteorite ore selection.
+8. Test the actual game versions being advertised in About.xml. Metadata support alone is not proof of a successful build or runtime test.
 
-RimWorld has a built-in uploader — there is no separate SteamCmd step.
+## 3. Steam Workshop upload
 
-1. The mod folder must be inside `RimWorld/Mods/` (in the monorepo the
-   `scripts/deploy.ps1` junction points at `mods/MineraisEMeteoros/`, the dev
-   copy; for the public upload, copy this `RimMoreMinerals/` folder into
-   `RimWorld/Mods/` instead).
-2. Launch RimWorld, enable the mod, restart.
-3. Main menu → **Mods** → select *RimMoreMinerals* → **Upload to Steam
-   Workshop** (bottom bar).
-4. First upload creates the Workshop item and writes `About/PublishedFileId.txt`
-   into the folder.
-   - **Keep that file locally.** Every later upload reads it to update the same
-     item instead of creating a duplicate.
-   - It is `.gitignore`d on purpose: it is tied to your Steam account, and a
-     cloner should not push to your item.
-5. On the Workshop page (browser), fill in:
-   - **Description** — Steam does not read `About.xml`. Paste the text from
-     `About.xml`'s `<description>` (Steam BBCode supported: `[b]`, `[list]`,
-     `[h1]`).
-   - **Tags** — `Mod`, `1.6`, and pick `Quality of life` / `Balance`.
-   - **Visibility** — Public when ready.
-6. Subsequent updates: repeat step 3; bump `CHANGELOG.md` and add a Steam change
-   note.
+RimWorld has a built-in uploader.
 
-## 3. GitHub repo
+1. Put the publish folder under `RimWorld/Mods/RimMoreMinerals`.
+2. Launch RimWorld and enable the mod.
+3. Main menu → Mods → select **RimMoreMinerals** → **Upload to Steam Workshop**.
+4. On first upload, keep the generated `About/PublishedFileId.txt` locally so later uploads update the same Workshop item.
+5. Update the Workshop description from the current `About.xml` `<description>` text. Steam does not automatically read that field.
+6. Check the game-version and Quality of Life tags against the versions actually built and tested.
+7. Add the matching release notes from `CHANGELOG.txt`.
 
-```bash
-cd RimMoreMinerals
-git init
-git add .
-git commit -m "RimMoreMinerals 1.0.0"
-git branch -M main
-git remote add origin https://github.com/<you>/RimMoreMinerals.git
-git push -u origin main
-git tag v1.0.0 && git push --tags
-```
+## 4. Release maintenance
 
-- Add a GitHub **Release** for `v1.0.0` with a zip of the folder, so non-Steam
-  users (and the RimWorld forum thread, if you make one) have a direct download.
-- The repo `README.md` is already player-facing; GitHub will show it on the
-  landing page.
-- Optional: a `.github/workflows/` build check that compiles `Source/` — not
-  required, the DLL is committed.
-
-## 4. When RimWorld 1.7 ships
-
-- Rebuild `Assemblies/MineraisEMeteoros.dll` against the new game DLLs.
-- Add `<li>1.7</li>` to `About.xml` `<supportedVersions>`.
-- Re-check the three patched vanilla methods still exist with the same
-  signatures (see `README.md` → *How it works*).
-- If 1.6 and 1.7 need different XML/DLLs, add `LoadFolders.xml`. Not needed now.
+- Update `About.xml` version, `CHANGELOG.txt`, `CHANGELOG.md`, README and translations together when relevant.
+- Rebuild the DLL after source changes; never describe an old binary as containing the current source.
+- Keep PackageId and existing Scribe setting keys stable.
+- Before adding or retaining a game version in the public metadata, check the Harmony patch targets and perform a game launch/map-generation test for that version.

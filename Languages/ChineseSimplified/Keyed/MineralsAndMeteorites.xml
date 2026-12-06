@@ -2,7 +2,11 @@
 <LanguageData>
   <MEM_SettingsCategory>RimMoreMinerals</MEM_SettingsCategory>
   <MEM_OreDensityLabel>地图上的矿石：比正常多 +{0}%</MEM_OreDensityLabel>
-  <MEM_OreDensityDesc>仅影响更改之后生成的地图，已生成的地图不会改变。</MEM_OreDensityDesc>
+  <MEM_OreDensityDesc>地图矿脉数量（每个矿脉的产出量不变）。仅影响更改后生成的新地图。</MEM_OreDensityDesc>
+  <MEM_IndividualOreWeightsTitle>各类矿石生成权重</MEM_IndividualOreWeightsTitle>
+  <MEM_IndividualOreWeightsDesc>自动读取游戏和已启用模组中 Def 的原始 mineableScatterCommonality 值。可直接编辑数值。这是相对选择权重，并非百分比。设为 0 后，该矿石不会被普通地图矿脉生成器选中。仅影响新生成的地图。</MEM_IndividualOreWeightsDesc>
+  <MEM_RestoreOreWeights>恢复矿石原始权重</MEM_RestoreOreWeights>
+  <MEM_NoMineableDefsFound>未找到可采矿物定义。请在 Def 加载完成后检查游戏日志。</MEM_NoMineableDefsFound>
   <MEM_MeteoriteFixedInterval>陨石按固定间隔降落（移出随机事件抽取池）</MEM_MeteoriteFixedInterval>
   <MEM_MeteoriteFixedIntervalTip>启用后，陨石撞击将离开叙事者的杂项事件列表，不再挤占其他事件的出场机会，而是按下方的间隔单独降落。关闭后，它会以游戏原本的频率重新参与事件抽取。</MEM_MeteoriteFixedIntervalTip>
   <MEM_MeteoriteIntervalLabel>陨石间隔：{0} 至 {1} 天</MEM_MeteoriteIntervalLabel>

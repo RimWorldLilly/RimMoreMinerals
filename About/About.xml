@@ -3,7 +3,7 @@
   <name>RimMoreMinerals</name>
   <author>Antonio</author>
   <packageId>Antonio.MineraisEMeteoros</packageId>
-  <modVersion IgnoreIfNoMatchingField="True">1.1.3</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.1.4</modVersion>
   <supportedVersions>
     <li>1.6</li>
     <li>1.7</li>
@@ -24,21 +24,22 @@
     <li>Ludeon.RimWorld.Anomaly</li>
     <li>Ludeon.RimWorld.Odyssey</li>
   </loadAfter>
-  <description>RimMoreMinerals is an easy-mode quality-of-life mod that hands the player more ore. Everything is adjustable in Options - Mod settings.
+  <description>RimMoreMinerals is a quality-of-life mod that lets you control map ore deposits and meteorites. All options are in Options - Mod settings.
 
-MAP GENERATION - only affects newly generated maps
+MAP ORE GENERATION - new maps only
 
-- More ore on the map. The number of ore deposits is increased (default +25%, adjustable up to +1000%).
-- Individual ore weights. The original mineableScatterCommonality values are loaded from the active game's Defs and can be edited directly. These are relative weights, not percentages. A value of 0 prevents that ore from being selected during normal map ore generation.
-- The individual weights change the mix of ore types, while the ore density setting changes the total number of deposits. Both settings work together. Existing maps are not modified.
+- Ore deposit density: changes the number of mineable ore lumps generated across the map. Default is +25%; the slider ranges from the vanilla amount to +1000%. It changes the number of deposits, not the yield of each lump.
+- Individual ore weights: loads each mineable resource Def's original mineableScatterCommonality value and lets you edit that value directly. These are relative selection weights, not percentages. A value of 0 prevents that resource from being selected by the normal map ore-lump generator.
+- These controls work together: the density slider changes how many ore-lump placements are attempted, while individual weights change which mineable resource is chosen for each placement. Raising one ore's weight changes the mix, not the total number of placements.
+- The original candidate pool, forced-def setting and max-value limit of the vanilla selection method are preserved. Original ThingDef values are not modified. Existing maps are not changed.
 
-METEORITE SYSTEM - works on any save, including an ongoing one
+METEORITES - also works in ongoing saves
 
-- Fixed interval. The meteorite impact is taken out of the storyteller's pool of miscellaneous events and falls on its own clock, every 15 to 30 days by default.
-- Always ore. Every meteorite carries ore, drawn with the game's original relative frequencies.
-- Shape by rarity. Meteorites use a 5-block cross, a 3x3 block, or a 13-block star according to ore rarity.
+- Fixed interval: moves MeteoriteImpact out of the storyteller's miscellaneous-event pool and schedules it independently. Default interval is 15 to 30 in-game days.
+- Always ore: replaces a plain-stone meteorite result with an ore resource selected using the game's original relative weights.
+- Shape by rarity: chooses a 5-block cross for uranium, plasteel and gold; a 3x3 group (9 blocks) for compacted machinery, silver and jade; or a 13-block star for steel. The matching shape is used by default 90% of the time.
 
-The individual ore settings do not modify ThingDef values and do not affect meteorite ore selection. Requires Harmony. Safe to add to or remove from an existing save.
+The individual map-ore weights do not affect meteorite ore selection. Requires Harmony. The mod adds no items, buildings or research.
 
-Available in English, German, Spanish, French, Italian, Portuguese (Brazil), Russian, Japanese, Korean and Simplified Chinese.</description>
+Languages: English, German, Spanish, French, Italian, Portuguese (Brazil), Russian, Japanese, Korean and Simplified Chinese.</description>
 </ModMetaData>

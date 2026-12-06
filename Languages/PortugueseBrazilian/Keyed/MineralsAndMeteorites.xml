@@ -2,7 +2,11 @@
 <LanguageData>
   <MEM_SettingsCategory>RimMoreMinerals</MEM_SettingsCategory>
   <MEM_OreDensityLabel>Minério no mapa: +{0}% em relação ao normal</MEM_OreDensityLabel>
-  <MEM_OreDensityDesc>Vale só para mapas gerados depois da mudança - um mapa já criado não muda.</MEM_OreDensityDesc>
+  <MEM_OreDensityDesc>Altera a quantidade de veios gerados, não o rendimento de cada veio. Vale apenas para mapas novos.</MEM_OreDensityDesc>
+  <MEM_IndividualOreWeightsTitle>Pesos de geração por minério</MEM_IndividualOreWeightsTitle>
+  <MEM_IndividualOreWeightsDesc>Os valores originais de mineableScatterCommonality dos Defs do jogo e dos mods ativos são carregados automaticamente. Edite o número diretamente. São pesos relativos, não porcentagens. O valor 0 impede que esse recurso seja escolhido na geração normal de veios. Vale apenas para mapas novos.</MEM_IndividualOreWeightsDesc>
+  <MEM_RestoreOreWeights>Restaurar pesos originais dos minérios</MEM_RestoreOreWeights>
+  <MEM_NoMineableDefsFound>Nenhuma definição de recurso minerável foi encontrada. Confira o log do jogo após o carregamento dos Defs.</MEM_NoMineableDefsFound>
   <MEM_MeteoriteFixedInterval>Meteoro em intervalo fixo (fora da roleta de eventos)</MEM_MeteoriteFixedInterval>
   <MEM_MeteoriteFixedIntervalTip>Ligado, o impacto de meteorito sai da lista de eventos diversos do contador de histórias, deixando de roubar a vez de outros eventos, e passa a cair sozinho no intervalo abaixo. Desligado, volta a disputar a roleta de eventos com a frequência original do jogo.</MEM_MeteoriteFixedIntervalTip>
   <MEM_MeteoriteIntervalLabel>Intervalo entre meteoros: {0} a {1} dias</MEM_MeteoriteIntervalLabel>

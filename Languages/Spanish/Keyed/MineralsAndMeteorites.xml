@@ -2,7 +2,11 @@
 <LanguageData>
   <MEM_SettingsCategory>RimMoreMinerals</MEM_SettingsCategory>
   <MEM_OreDensityLabel>Mineral en el mapa: +{0}% sobre lo normal</MEM_OreDensityLabel>
-  <MEM_OreDensityDesc>Solo afecta a los mapas generados después del cambio; un mapa ya creado no se modifica.</MEM_OreDensityDesc>
+  <MEM_OreDensityDesc>Cambia la cantidad de vetas generadas, no el rendimiento de cada veta. Solo afecta a mapas nuevos.</MEM_OreDensityDesc>
+  <MEM_IndividualOreWeightsTitle>Pesos de aparición de cada mineral</MEM_IndividualOreWeightsTitle>
+  <MEM_IndividualOreWeightsDesc>Los valores originales de mineableScatterCommonality de los Defs del juego y de los mods activos se cargan automáticamente. Edita el número directamente. Son pesos relativos, no porcentajes. El valor 0 impide que ese recurso se seleccione durante la generación normal de vetas. Solo afecta a mapas nuevos.</MEM_IndividualOreWeightsDesc>
+  <MEM_RestoreOreWeights>Restaurar los pesos originales de los minerales</MEM_RestoreOreWeights>
+  <MEM_NoMineableDefsFound>No se encontraron definiciones de recursos minables. Comprueba el registro del juego después de cargar los Defs.</MEM_NoMineableDefsFound>
   <MEM_MeteoriteFixedInterval>Meteoritos en intervalo fijo (fuera de la lista de eventos aleatorios)</MEM_MeteoriteFixedInterval>
   <MEM_MeteoriteFixedIntervalTip>Si está activo, el impacto de meteorito sale de la lista de eventos varios del narrador, de modo que ya no le quita el turno a otros eventos, y cae por su cuenta en el intervalo de abajo. Si está desactivado, vuelve a competir en la lista de eventos con la frecuencia original del juego.</MEM_MeteoriteFixedIntervalTip>
   <MEM_MeteoriteIntervalLabel>Intervalo entre meteoritos: {0} a {1} días</MEM_MeteoriteIntervalLabel>

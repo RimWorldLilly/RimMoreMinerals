@@ -2,7 +2,11 @@
 <LanguageData>
   <MEM_SettingsCategory>RimMoreMinerals</MEM_SettingsCategory>
   <MEM_OreDensityLabel>Руда на карте: +{0}% к обычному количеству</MEM_OreDensityLabel>
-  <MEM_OreDensityDesc>Влияет только на карты, созданные после изменения; уже созданная карта не меняется.</MEM_OreDensityDesc>
+  <MEM_OreDensityDesc>Меняет количество создаваемых рудных жил, а не выход ресурсов из каждой жилы. Действует только на новые карты.</MEM_OreDensityDesc>
+  <MEM_IndividualOreWeightsTitle>Вес появления отдельных видов руды</MEM_IndividualOreWeightsTitle>
+  <MEM_IndividualOreWeightsDesc>Исходные значения mineableScatterCommonality загружаются из игры и активных модов автоматически. Изменяйте число напрямую. Это относительные веса выбора, а не проценты. Значение 0 исключает ресурс из обычного выбора рудных жил на карте. Действует только на новые карты.</MEM_IndividualOreWeightsDesc>
+  <MEM_RestoreOreWeights>Восстановить исходные веса руды</MEM_RestoreOreWeights>
+  <MEM_NoMineableDefsFound>Не найдены определения добываемых ресурсов. Проверьте журнал игры после загрузки Def.</MEM_NoMineableDefsFound>
   <MEM_MeteoriteFixedInterval>Метеориты с фиксированным интервалом (вне пула случайных событий)</MEM_MeteoriteFixedInterval>
   <MEM_MeteoriteFixedIntervalTip>Когда включено, падение метеорита выходит из списка прочих событий рассказчика и больше не отбирает очередь у других событий, а падает само по себе с интервалом, заданным ниже. Когда выключено, метеорит снова участвует в пуле событий с исходной частотой игры.</MEM_MeteoriteFixedIntervalTip>
   <MEM_MeteoriteIntervalLabel>Интервал между метеоритами: от {0} до {1} дней</MEM_MeteoriteIntervalLabel>

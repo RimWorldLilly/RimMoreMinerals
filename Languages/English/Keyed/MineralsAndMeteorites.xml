@@ -2,9 +2,9 @@
 <LanguageData>
   <MEM_SettingsCategory>RimMoreMinerals</MEM_SettingsCategory>
   <MEM_OreDensityLabel>Ore on the map: +{0}% over normal</MEM_OreDensityLabel>
-  <MEM_OreDensityDesc>Only affects maps generated after the change - an existing map is not modified.</MEM_OreDensityDesc>
+  <MEM_OreDensityDesc>Controls the number of ore deposits, not the yield of each deposit. Applies only to newly generated maps.</MEM_OreDensityDesc>
   <MEM_IndividualOreWeightsTitle>Individual ore generation weights</MEM_IndividualOreWeightsTitle>
-  <MEM_IndividualOreWeightsDesc>Original game values are loaded automatically. Edit a value directly; 0 disables that ore during map generation. These are relative weights, not percentages. Only newly generated maps are affected.</MEM_IndividualOreWeightsDesc>
+  <MEM_IndividualOreWeightsDesc>Original mineableScatterCommonality values are read from the game and active-mod Defs. Edit the number directly. These are relative selection weights, not percentages. A value of 0 prevents that resource from being selected by normal map ore-lump generation. Applies only to newly generated maps.</MEM_IndividualOreWeightsDesc>
   <MEM_RestoreOreWeights>Restore original ore weights</MEM_RestoreOreWeights>
   <MEM_NoMineableDefsFound>No mineable resource definitions were found. Check the game log after Def loading.</MEM_NoMineableDefsFound>
   <MEM_MeteoriteFixedInterval>Meteorites on a fixed interval (outside the random event pool)</MEM_MeteoriteFixedInterval>

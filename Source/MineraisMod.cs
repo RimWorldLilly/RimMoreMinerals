@@ -121,7 +121,8 @@ namespace MineraisEMeteoros
             list.Label("MEM_OreDensityLabel".Translate(
                 ((Settings.multiplicadorMinerio - 1f) * 100f).ToString("F0")));
             list.Label("MEM_OreDensityDesc".Translate());
-            Settings.multiplicadorMinerio = list.Slider(Settings.multiplicadorMinerio, 1f, 3f);
+            // 11x total generation = 1000% more ore than the vanilla baseline.
+            Settings.multiplicadorMinerio = list.Slider(Settings.multiplicadorMinerio, 1f, 11f);
 
             list.GapLine();
 

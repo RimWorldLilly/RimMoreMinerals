@@ -1,0 +1,21 @@
+# OS / editor junk
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+.vscode/
+.idea/
+
+# RimWorld player logs, if copied here for debugging
+*.log
+
+# C# build intermediates. The final DLL (Assemblies/MineraisEMeteoros.dll) is
+# committed on purpose: it is what the game loads, and not everyone cloning the
+# repo has a C# compiler set up.
+*.pdb
+obj/
+bin/
+
+# Steam Workshop writes this on first upload; it is machine/account specific
+# and should not be committed.
+About/PublishedFileId.txt

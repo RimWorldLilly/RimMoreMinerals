@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MEM_SettingsCategory>RimMoreMinerals</MEM_SettingsCategory>
+  <MEM_OreDensityLabel>Ore on the map: +{0}% over normal</MEM_OreDensityLabel>
+  <MEM_OreDensityDesc>Only affects maps generated after the change - an existing map is not modified.</MEM_OreDensityDesc>
+  <MEM_MeteoriteFixedInterval>Meteorites on a fixed interval (outside the random event pool)</MEM_MeteoriteFixedInterval>
+  <MEM_MeteoriteFixedIntervalTip>When on, the meteorite impact leaves the storyteller's list of miscellaneous events, so it no longer steals a turn from other events, and falls on its own on the interval below. When off, it competes in the event pool at the game's original frequency.</MEM_MeteoriteFixedIntervalTip>
+  <MEM_MeteoriteIntervalLabel>Interval between meteorites: {0} to {1} days</MEM_MeteoriteIntervalLabel>
+  <MEM_MeteoriteIntervalMin>minimum: {0} days</MEM_MeteoriteIntervalMin>
+  <MEM_MeteoriteIntervalMax>maximum: {0} days</MEM_MeteoriteIntervalMax>
+  <MEM_MeteoriteIntervalNote>Applies immediately, including in an ongoing game.</MEM_MeteoriteIntervalNote>
+  <MEM_MeteoriteAlwaysOre>Meteorites always carry ore</MEM_MeteoriteAlwaysOre>
+  <MEM_MeteoriteAlwaysOreTip>In vanilla, 40% of meteorites are a lump of plain stone. When on, every meteorite carries ore, drawn with the game's own relative frequencies (steel common, plasteel rare).</MEM_MeteoriteAlwaysOreTip>
+  <MEM_MeteoriteShapeByRarity>Meteorite shape set by ore rarity</MEM_MeteoriteShapeByRarity>
+  <MEM_MeteoriteShapeByRarityTip>In vanilla a meteorite has 8 to 20 blocks in an irregular blob. When on, it takes one of three fixed shapes: a cross (5 blocks) for uranium, plasteel and gold; a 3x3 (9 blocks) for compacted machinery, silver and jade; a star (13 blocks) for steel.</MEM_MeteoriteShapeByRarityTip>
+  <MEM_MeteoriteMainShapeChance>Chance of the matching shape: {0}% (the other two split the remaining {1}%)</MEM_MeteoriteMainShapeChance>
+  <MEM_RestoreDefaults>Restore defaults</MEM_RestoreDefaults>
+</LanguageData>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MEM_SettingsCategory>RimMoreMinerals</MEM_SettingsCategory>
+  <MEM_OreDensityLabel>マップ上の鉱石: 通常より +{0}%</MEM_OreDensityLabel>
+  <MEM_OreDensityDesc>変更後に生成されるマップにのみ影響します。既存のマップは変更されません。</MEM_OreDensityDesc>
+  <MEM_MeteoriteFixedInterval>隕石を一定間隔で発生させる（ランダムイベントの抽選から外す）</MEM_MeteoriteFixedInterval>
+  <MEM_MeteoriteFixedIntervalTip>有効にすると、隕石の落下はストーリーテラーのその他イベント一覧から外れ、他のイベントの出番を奪わなくなり、下記の間隔で単独で落下します。無効にすると、ゲーム本来の頻度でイベント抽選に戻ります。</MEM_MeteoriteFixedIntervalTip>
+  <MEM_MeteoriteIntervalLabel>隕石の間隔: {0}〜{1}日</MEM_MeteoriteIntervalLabel>
+  <MEM_MeteoriteIntervalMin>最小: {0}日</MEM_MeteoriteIntervalMin>
+  <MEM_MeteoriteIntervalMax>最大: {0}日</MEM_MeteoriteIntervalMax>
+  <MEM_MeteoriteIntervalNote>進行中のゲームでも、即座に反映されます。</MEM_MeteoriteIntervalNote>
+  <MEM_MeteoriteAlwaysOre>隕石は必ず鉱石を伴う</MEM_MeteoriteAlwaysOre>
+  <MEM_MeteoriteAlwaysOreTip>バニラでは隕石の40%が普通の石の塊です。有効にすると、すべての隕石が鉱石を伴い、ゲーム本来の相対頻度で抽選されます（鋼鉄は多く、プラスチールは稀）。</MEM_MeteoriteAlwaysOreTip>
+  <MEM_MeteoriteShapeByRarity>鉱石の希少度で隕石の形を決める</MEM_MeteoriteShapeByRarity>
+  <MEM_MeteoriteShapeByRarityTip>バニラでは隕石は8〜20ブロックの不規則な塊です。有効にすると、3種類の固定形状のいずれかになります。十字（5ブロック）はウラン・プラスチール・金、3x3（9ブロック）は圧縮された機械・銀・翡翠、星形（13ブロック）は鋼鉄です。</MEM_MeteoriteShapeByRarityTip>
+  <MEM_MeteoriteMainShapeChance>対応する形になる確率: {0}%（残りの{1}%を他の2つで分け合います）</MEM_MeteoriteMainShapeChance>
+  <MEM_RestoreDefaults>初期設定に戻す</MEM_RestoreDefaults>
+</LanguageData>

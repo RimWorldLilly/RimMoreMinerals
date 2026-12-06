@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MEM_SettingsCategory>RimMoreMinerals</MEM_SettingsCategory>
+  <MEM_OreDensityLabel>Minerai sur la carte : +{0}% par rapport à la normale</MEM_OreDensityLabel>
+  <MEM_OreDensityDesc>N'affecte que les cartes générées après le changement ; une carte déjà créée n'est pas modifiée.</MEM_OreDensityDesc>
+  <MEM_MeteoriteFixedInterval>Météorites à intervalle fixe (hors de la liste d'événements aléatoires)</MEM_MeteoriteFixedInterval>
+  <MEM_MeteoriteFixedIntervalTip>Si activé, l'impact de météorite quitte la liste des événements divers du narrateur, si bien qu'il ne prend plus la place d'un autre événement, et tombe de lui-même selon l'intervalle ci-dessous. Si désactivé, il concourt de nouveau dans la liste d'événements à la fréquence d'origine du jeu.</MEM_MeteoriteFixedIntervalTip>
+  <MEM_MeteoriteIntervalLabel>Intervalle entre météorites : {0} à {1} jours</MEM_MeteoriteIntervalLabel>
+  <MEM_MeteoriteIntervalMin>minimum : {0} jours</MEM_MeteoriteIntervalMin>
+  <MEM_MeteoriteIntervalMax>maximum : {0} jours</MEM_MeteoriteIntervalMax>
+  <MEM_MeteoriteIntervalNote>S'applique immédiatement, y compris dans une partie en cours.</MEM_MeteoriteIntervalNote>
+  <MEM_MeteoriteAlwaysOre>Les météorites apportent toujours du minerai</MEM_MeteoriteAlwaysOre>
+  <MEM_MeteoriteAlwaysOreTip>Dans le jeu de base, 40% des météorites sont un bloc de pierre ordinaire. Si activé, chaque météorite apporte du minerai, tiré au sort avec les fréquences relatives du jeu (l'acier est courant, le placier est rare).</MEM_MeteoriteAlwaysOreTip>
+  <MEM_MeteoriteShapeByRarity>Forme de la météorite selon la rareté du minerai</MEM_MeteoriteShapeByRarity>
+  <MEM_MeteoriteShapeByRarityTip>Dans le jeu de base, une météorite compte de 8 à 20 blocs de forme irrégulière. Si activé, elle prend l'une de trois formes fixes : une croix (5 blocs) pour l'uranium, le placier et l'or ; un 3x3 (9 blocs) pour la machinerie compactée, l'argent et le jade ; une étoile (13 blocs) pour l'acier.</MEM_MeteoriteShapeByRarityTip>
+  <MEM_MeteoriteMainShapeChance>Chance d'obtenir la forme correspondante : {0}% (les deux autres se partagent les {1}% restants)</MEM_MeteoriteMainShapeChance>
+  <MEM_RestoreDefaults>Rétablir les valeurs par défaut</MEM_RestoreDefaults>
+</LanguageData>

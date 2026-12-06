@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MEM_SettingsCategory>RimMoreMinerals</MEM_SettingsCategory>
+  <MEM_OreDensityLabel>Erz auf der Karte: +{0}% gegenüber normal</MEM_OreDensityLabel>
+  <MEM_OreDensityDesc>Wirkt sich nur auf Karten aus, die nach der Änderung erzeugt werden - eine bestehende Karte wird nicht verändert.</MEM_OreDensityDesc>
+  <MEM_MeteoriteFixedInterval>Meteoriten in festem Intervall (außerhalb des Zufallsereignis-Pools)</MEM_MeteoriteFixedInterval>
+  <MEM_MeteoriteFixedIntervalTip>Wenn aktiv, verlässt der Meteoriteneinschlag die Liste der sonstigen Ereignisse des Erzählers und nimmt so keinem anderen Ereignis mehr den Platz weg; er fällt eigenständig im unten eingestellten Intervall. Wenn deaktiviert, konkurriert er wieder mit der ursprünglichen Häufigkeit des Spiels im Ereignis-Pool.</MEM_MeteoriteFixedIntervalTip>
+  <MEM_MeteoriteIntervalLabel>Abstand zwischen Meteoriten: {0} bis {1} Tage</MEM_MeteoriteIntervalLabel>
+  <MEM_MeteoriteIntervalMin>Minimum: {0} Tage</MEM_MeteoriteIntervalMin>
+  <MEM_MeteoriteIntervalMax>Maximum: {0} Tage</MEM_MeteoriteIntervalMax>
+  <MEM_MeteoriteIntervalNote>Wirkt sofort, auch in einem laufenden Spiel.</MEM_MeteoriteIntervalNote>
+  <MEM_MeteoriteAlwaysOre>Meteoriten bringen immer Erz</MEM_MeteoriteAlwaysOre>
+  <MEM_MeteoriteAlwaysOreTip>Im Original sind 40% der Meteoriten ein Klumpen gewöhnlichen Gesteins. Wenn aktiv, bringt jeder Meteorit Erz, ausgelost mit den spieleigenen relativen Häufigkeiten (Stahl häufig, Plastahl selten).</MEM_MeteoriteAlwaysOreTip>
+  <MEM_MeteoriteShapeByRarity>Meteoritenform nach Erzseltenheit</MEM_MeteoriteShapeByRarity>
+  <MEM_MeteoriteShapeByRarityTip>Im Original hat ein Meteorit 8 bis 20 Blöcke in unregelmäßiger Form. Wenn aktiv, nimmt er eine von drei festen Formen an: ein Kreuz (5 Blöcke) für Uran, Plastahl und Gold; ein 3x3 (9 Blöcke) für verdichtete Maschinen, Silber und Jade; ein Stern (13 Blöcke) für Stahl.</MEM_MeteoriteShapeByRarityTip>
+  <MEM_MeteoriteMainShapeChance>Chance auf die passende Form: {0}% (die anderen beiden teilen sich die restlichen {1}%)</MEM_MeteoriteMainShapeChance>
+  <MEM_RestoreDefaults>Standardwerte wiederherstellen</MEM_RestoreDefaults>
+</LanguageData>

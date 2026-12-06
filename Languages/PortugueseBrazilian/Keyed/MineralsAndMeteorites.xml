@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MEM_SettingsCategory>RimMoreMinerals</MEM_SettingsCategory>
+  <MEM_OreDensityLabel>Minério no mapa: +{0}% em relação ao normal</MEM_OreDensityLabel>
+  <MEM_OreDensityDesc>Vale só para mapas gerados depois da mudança - um mapa já criado não muda.</MEM_OreDensityDesc>
+  <MEM_MeteoriteFixedInterval>Meteoro em intervalo fixo (fora da roleta de eventos)</MEM_MeteoriteFixedInterval>
+  <MEM_MeteoriteFixedIntervalTip>Ligado, o impacto de meteorito sai da lista de eventos diversos do contador de histórias, deixando de roubar a vez de outros eventos, e passa a cair sozinho no intervalo abaixo. Desligado, volta a disputar a roleta de eventos com a frequência original do jogo.</MEM_MeteoriteFixedIntervalTip>
+  <MEM_MeteoriteIntervalLabel>Intervalo entre meteoros: {0} a {1} dias</MEM_MeteoriteIntervalLabel>
+  <MEM_MeteoriteIntervalMin>mínimo: {0} dias</MEM_MeteoriteIntervalMin>
+  <MEM_MeteoriteIntervalMax>máximo: {0} dias</MEM_MeteoriteIntervalMax>
+  <MEM_MeteoriteIntervalNote>Vale na hora, inclusive em jogo em andamento.</MEM_MeteoriteIntervalNote>
+  <MEM_MeteoriteAlwaysOre>Meteoro sempre traz minério</MEM_MeteoriteAlwaysOre>
+  <MEM_MeteoriteAlwaysOreTip>No vanilla, 40% dos meteoros são um bloco de pedra comum. Ligado, todo meteoro traz minério, sorteado com as mesmas frequências relativas do jogo (aço comum, plaço raro).</MEM_MeteoriteAlwaysOreTip>
+  <MEM_MeteoriteShapeByRarity>Formato do meteoro pela raridade do minério</MEM_MeteoriteShapeByRarity>
+  <MEM_MeteoriteShapeByRarityTip>No vanilla o meteoro tem de 8 a 20 blocos, em formato irregular. Ligado, ele assume um de três formatos fixos: cruz (5 blocos) para urânio, plaço e ouro; 3x3 (9 blocos) para maquinário compactado, prata e jade; estrela (13 blocos) para aço.</MEM_MeteoriteShapeByRarityTip>
+  <MEM_MeteoriteMainShapeChance>Chance do formato correspondente: {0}% (os outros dois dividem os {1}% restantes)</MEM_MeteoriteMainShapeChance>
+  <MEM_RestoreDefaults>Restaurar padrões</MEM_RestoreDefaults>
+</LanguageData>

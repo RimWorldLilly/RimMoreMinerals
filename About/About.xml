@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>RimMoreMinerals</name>
+  <author>Antonio</author>
+  <packageId>Antonio.MineraisEMeteoros</packageId>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Ludeon.RimWorld.Royalty</li>
+    <li>Ludeon.RimWorld.Ideology</li>
+    <li>Ludeon.RimWorld.Biotech</li>
+    <li>Ludeon.RimWorld.Anomaly</li>
+    <li>Ludeon.RimWorld.Odyssey</li>
+  </loadAfter>
+  <description>RimMoreMinerals is an easy-mode quality-of-life mod that hands the player more ore, in two independent ways. Everything is adjustable in Options - Mod settings.
+
+MAP GENERATION - only affects new saves
+
+- More ore on the map. The ore deposits placed while a map is generated are made more numerous (default +25%, adjustable up to +200%). The ratio between ores and the variation by terrain are left exactly as the game intends - only the amount goes up. This applies only to maps generated after the mod is enabled; a map that already exists is not changed.
+
+METEORITE SYSTEM - works on any save, including an ongoing one
+
+- Fixed interval. The meteorite impact is taken out of the storyteller's pool of miscellaneous events - where making it more frequent only made every other event rarer - and falls on its own clock, every 15 to 30 days by default.
+
+- Always ore. In vanilla, 40% of meteorites are a lump of plain stone. Here every meteorite carries ore, drawn with the game's own relative frequencies (steel is common, plasteel is rare).
+
+- Shape by rarity. Instead of the 8 to 20 irregular blocks of vanilla, the meteorite lands in one of three shapes - a 5-block cross for uranium, plasteel and gold; a 3x3 block for compacted machinery, silver and jade; a 13-block star for steel. Each ore uses its own shape on 90% of impacts.
+
+Adds no items, buildings or research, and does not redeclare any of the game's defs, so it does not conflict with mods that change rocks, ores or events. Requires Harmony. Safe to add to or remove from an existing save.
+
+Available in English, German, Spanish, French, Italian, Portuguese (Brazil), Russian, Japanese, Korean and Simplified Chinese.</description>
+</ModMetaData>

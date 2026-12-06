@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MEM_SettingsCategory>RimMoreMinerals</MEM_SettingsCategory>
+  <MEM_OreDensityLabel>地图上的矿石：比正常多 +{0}%</MEM_OreDensityLabel>
+  <MEM_OreDensityDesc>仅影响更改之后生成的地图，已生成的地图不会改变。</MEM_OreDensityDesc>
+  <MEM_MeteoriteFixedInterval>陨石按固定间隔降落（移出随机事件抽取池）</MEM_MeteoriteFixedInterval>
+  <MEM_MeteoriteFixedIntervalTip>启用后，陨石撞击将离开叙事者的杂项事件列表，不再挤占其他事件的出场机会，而是按下方的间隔单独降落。关闭后，它会以游戏原本的频率重新参与事件抽取。</MEM_MeteoriteFixedIntervalTip>
+  <MEM_MeteoriteIntervalLabel>陨石间隔：{0} 至 {1} 天</MEM_MeteoriteIntervalLabel>
+  <MEM_MeteoriteIntervalMin>最小：{0} 天</MEM_MeteoriteIntervalMin>
+  <MEM_MeteoriteIntervalMax>最大：{0} 天</MEM_MeteoriteIntervalMax>
+  <MEM_MeteoriteIntervalNote>立即生效，包括进行中的存档。</MEM_MeteoriteIntervalNote>
+  <MEM_MeteoriteAlwaysOre>陨石必定携带矿石</MEM_MeteoriteAlwaysOre>
+  <MEM_MeteoriteAlwaysOreTip>原版中 40% 的陨石是一块普通石头。启用后，每颗陨石都携带矿石，并按游戏原本的相对频率抽取（钢铁常见，玻璃钢稀有）。</MEM_MeteoriteAlwaysOreTip>
+  <MEM_MeteoriteShapeByRarity>按矿石稀有度决定陨石形状</MEM_MeteoriteShapeByRarity>
+  <MEM_MeteoriteShapeByRarityTip>原版陨石由 8 到 20 个不规则方块组成。启用后，它会呈现三种固定形状之一：十字（5 块）对应铀、玻璃钢和黄金；3x3（9 块）对应压缩机械、白银和玉石；星形（13 块）对应钢铁。</MEM_MeteoriteShapeByRarityTip>
+  <MEM_MeteoriteMainShapeChance>对应形状出现的几率：{0}%（其余两种形状平分剩下的 {1}%）</MEM_MeteoriteMainShapeChance>
+  <MEM_RestoreDefaults>恢复默认设置</MEM_RestoreDefaults>
+</LanguageData>

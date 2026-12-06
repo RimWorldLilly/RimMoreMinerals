@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MEM_SettingsCategory>RimMoreMinerals</MEM_SettingsCategory>
+  <MEM_OreDensityLabel>Mineral en el mapa: +{0}% sobre lo normal</MEM_OreDensityLabel>
+  <MEM_OreDensityDesc>Solo afecta a los mapas generados después del cambio; un mapa ya creado no se modifica.</MEM_OreDensityDesc>
+  <MEM_MeteoriteFixedInterval>Meteoritos en intervalo fijo (fuera de la lista de eventos aleatorios)</MEM_MeteoriteFixedInterval>
+  <MEM_MeteoriteFixedIntervalTip>Si está activo, el impacto de meteorito sale de la lista de eventos varios del narrador, de modo que ya no le quita el turno a otros eventos, y cae por su cuenta en el intervalo de abajo. Si está desactivado, vuelve a competir en la lista de eventos con la frecuencia original del juego.</MEM_MeteoriteFixedIntervalTip>
+  <MEM_MeteoriteIntervalLabel>Intervalo entre meteoritos: {0} a {1} días</MEM_MeteoriteIntervalLabel>
+  <MEM_MeteoriteIntervalMin>mínimo: {0} días</MEM_MeteoriteIntervalMin>
+  <MEM_MeteoriteIntervalMax>máximo: {0} días</MEM_MeteoriteIntervalMax>
+  <MEM_MeteoriteIntervalNote>Se aplica al instante, incluso en una partida en curso.</MEM_MeteoriteIntervalNote>
+  <MEM_MeteoriteAlwaysOre>Los meteoritos siempre traen mineral</MEM_MeteoriteAlwaysOre>
+  <MEM_MeteoriteAlwaysOreTip>En el juego original, el 40% de los meteoritos es un bloque de piedra común. Si está activo, todo meteorito trae mineral, sorteado con las mismas frecuencias relativas del juego (el acero es común, el plastanio es raro).</MEM_MeteoriteAlwaysOreTip>
+  <MEM_MeteoriteShapeByRarity>Forma del meteorito según la rareza del mineral</MEM_MeteoriteShapeByRarity>
+  <MEM_MeteoriteShapeByRarityTip>En el juego original, un meteorito tiene de 8 a 20 bloques con forma irregular. Si está activo, adopta una de tres formas fijas: una cruz (5 bloques) para uranio, plastanio y oro; un 3x3 (9 bloques) para maquinaria compactada, plata y jade; una estrella (13 bloques) para acero.</MEM_MeteoriteShapeByRarityTip>
+  <MEM_MeteoriteMainShapeChance>Probabilidad de la forma correspondiente: {0}% (las otras dos se reparten el {1}% restante)</MEM_MeteoriteMainShapeChance>
+  <MEM_RestoreDefaults>Restaurar valores por defecto</MEM_RestoreDefaults>
+</LanguageData>

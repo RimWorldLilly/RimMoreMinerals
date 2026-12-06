@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MEM_SettingsCategory>RimMoreMinerals</MEM_SettingsCategory>
+  <MEM_OreDensityLabel>Руда на карте: +{0}% к обычному количеству</MEM_OreDensityLabel>
+  <MEM_OreDensityDesc>Влияет только на карты, созданные после изменения; уже созданная карта не меняется.</MEM_OreDensityDesc>
+  <MEM_MeteoriteFixedInterval>Метеориты с фиксированным интервалом (вне пула случайных событий)</MEM_MeteoriteFixedInterval>
+  <MEM_MeteoriteFixedIntervalTip>Когда включено, падение метеорита выходит из списка прочих событий рассказчика и больше не отбирает очередь у других событий, а падает само по себе с интервалом, заданным ниже. Когда выключено, метеорит снова участвует в пуле событий с исходной частотой игры.</MEM_MeteoriteFixedIntervalTip>
+  <MEM_MeteoriteIntervalLabel>Интервал между метеоритами: от {0} до {1} дней</MEM_MeteoriteIntervalLabel>
+  <MEM_MeteoriteIntervalMin>минимум: {0} дней</MEM_MeteoriteIntervalMin>
+  <MEM_MeteoriteIntervalMax>максимум: {0} дней</MEM_MeteoriteIntervalMax>
+  <MEM_MeteoriteIntervalNote>Применяется сразу, в том числе в текущей игре.</MEM_MeteoriteIntervalNote>
+  <MEM_MeteoriteAlwaysOre>Метеориты всегда приносят руду</MEM_MeteoriteAlwaysOre>
+  <MEM_MeteoriteAlwaysOreTip>В оригинале 40% метеоритов - это глыба обычного камня. Когда включено, каждый метеорит приносит руду, выбранную с теми же относительными частотами, что и в игре (сталь - часто, пластосталь - редко).</MEM_MeteoriteAlwaysOreTip>
+  <MEM_MeteoriteShapeByRarity>Форма метеорита по редкости руды</MEM_MeteoriteShapeByRarity>
+  <MEM_MeteoriteShapeByRarityTip>В оригинале метеорит состоит из 8-20 блоков неправильной формы. Когда включено, он принимает одну из трёх фиксированных форм: крест (5 блоков) для урана, пластостали и золота; 3x3 (9 блоков) для спрессованных механизмов, серебра и нефрита; звезда (13 блоков) для стали.</MEM_MeteoriteShapeByRarityTip>
+  <MEM_MeteoriteMainShapeChance>Шанс подходящей формы: {0}% (остальные две делят оставшиеся {1}%)</MEM_MeteoriteMainShapeChance>
+  <MEM_RestoreDefaults>Сбросить настройки</MEM_RestoreDefaults>
+</LanguageData>

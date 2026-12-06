@@ -1,3 +1,5 @@
+using System.Collections.Generic;
+using System.Globalization;
 using UnityEngine;
 using Verse;
 
@@ -5,30 +7,19 @@ namespace MineraisEMeteoros
 {
     public class MineraisModSettings : ModSettings
     {
-        // 1.25 = +25% ore blotches during map generation.
         public float multiplicadorMinerio = 1.25f;
-
-        // When true, the meteorite leaves the storyteller's "Misc" event pool
-        // (baseChance = 0) and falls on its own fixed interval. When false, it
-        // goes back to the vanilla baseChance and competes like any other event.
         public bool meteoroPeriodico = true;
-
-        // Interval, in game days, between one impact and the next. Rolled
-        // uniformly in this range for each meteorite.
         public float meteoroDiasMin = 15f;
         public float meteoroDiasMax = 30f;
-
-        // Every meteorite carries ore; none arrives as a lump of plain stone.
         public bool soMeteoroDeMinerio = true;
-
-        // When true, the meteorite size stops being 8-20 random blocks and
-        // becomes one of three fixed shapes (cross 5 / 3x3 9 / star 13), chosen
-        // by the rarity of the rolled ore.
         public bool formatoPorRaridade = true;
-
-        // Chance for the "matching" shape of that ore to be used. The remainder
-        // is split evenly between the other two shapes (0.90 -> 90/5/5).
         public float chanceFormatoPrincipal = 0.90f;
+
+        // Only explicitly edited values are stored. Missing keys use the current
+        // original ThingDef value, which also supports ores added by other mods.
+        public Dictionary<string, float> oreWeights = new Dictionary<string, float>();
+        private List<string> savedOreNames = new List<string>();
+        private List<float> savedOreWeights = new List<float>();
 
         public override void ExposeData()
         {
@@ -40,69 +31,61 @@ namespace MineraisEMeteoros
             Scribe_Values.Look(ref soMeteoroDeMinerio, "soMeteoroDeMinerio", true);
             Scribe_Values.Look(ref formatoPorRaridade, "formatoPorRaridade", true);
             Scribe_Values.Look(ref chanceFormatoPrincipal, "chanceFormatoPrincipal", 0.90f);
+            Scribe_Collections.Look(ref savedOreNames, "oreWeightDefNames", LookMode.Value);
+            Scribe_Collections.Look(ref savedOreWeights, "oreWeightValues", LookMode.Value);
+
+            if (Scribe.mode == LoadSaveMode.PostLoadInit)
+            {
+                oreWeights.Clear();
+                if (savedOreNames != null && savedOreWeights != null)
+                {
+                    int count = Mathf.Min(savedOreNames.Count, savedOreWeights.Count);
+                    for (int i = 0; i < count; i++)
+                    {
+                        if (!string.IsNullOrEmpty(savedOreNames[i]))
+                            oreWeights[savedOreNames[i]] = Mathf.Max(0f, savedOreWeights[i]);
+                    }
+                }
+            }
+            else if (Scribe.mode == LoadSaveMode.Saving)
+            {
+                savedOreNames = new List<string>(oreWeights.Keys);
+                savedOreWeights = new List<float>();
+                for (int i = 0; i < savedOreNames.Count; i++)
+                    savedOreWeights.Add(oreWeights[savedOreNames[i]]);
+            }
         }
     }
 
-    // Static access to the settings. Centralises the null check so the patches
-    // do not need to know whether the Mod has been instantiated yet (a patch can
-    // run before that on a load error).
     public static class MineraisSettings
     {
-        public static MineraisModSettings Get
-        {
-            get { return MineraisMod.Settings; }
-        }
-
-        public static float MultiplicadorMinerio
-        {
-            get { return Get != null ? Get.multiplicadorMinerio : 1.25f; }
-        }
-
-        public static bool MeteoroPeriodico
-        {
-            get { return Get == null || Get.meteoroPeriodico; }
-        }
-
-        public static float MeteoroDiasMin
-        {
-            get { return Get != null ? Get.meteoroDiasMin : 15f; }
-        }
-
-        // Never returns a maximum below the minimum -- the two sliders are
-        // independent and the player can cross one over the other.
+        public static MineraisModSettings Get { get { return MineraisMod.Settings; } }
+        public static float MultiplicadorMinerio { get { return Get != null ? Get.multiplicadorMinerio : 1.25f; } }
+        public static bool MeteoroPeriodico { get { return Get == null || Get.meteoroPeriodico; } }
+        public static float MeteoroDiasMin { get { return Get != null ? Get.meteoroDiasMin : 15f; } }
         public static float MeteoroDiasMax
         {
             get
             {
                 float max = Get != null ? Get.meteoroDiasMax : 30f;
-                float min = MeteoroDiasMin;
-                return max < min ? min : max;
+                return max < MeteoroDiasMin ? MeteoroDiasMin : max;
             }
         }
-
-        public static bool SoMeteoroDeMinerio
-        {
-            get { return Get == null || Get.soMeteoroDeMinerio; }
-        }
-
-        public static bool FormatoPorRaridade
-        {
-            get { return Get == null || Get.formatoPorRaridade; }
-        }
-
-        public static float ChanceFormatoPrincipal
-        {
-            get { return Get != null ? Get.chanceFormatoPrincipal : 0.90f; }
-        }
+        public static bool SoMeteoroDeMinerio { get { return Get == null || Get.soMeteoroDeMinerio; } }
+        public static bool FormatoPorRaridade { get { return Get == null || Get.formatoPorRaridade; } }
+        public static float ChanceFormatoPrincipal { get { return Get != null ? Get.chanceFormatoPrincipal : 0.90f; } }
     }
 
     public class MineraisMod : Mod
     {
         public static MineraisModSettings Settings;
+        private Vector2 settingsScrollPosition;
+        private static readonly Dictionary<string, string> oreWeightBuffers = new Dictionary<string, string>();
 
         public MineraisMod(ModContentPack content) : base(content)
         {
             Settings = GetSettings<MineraisModSettings>();
+            OreWeightSettings.CaptureDefaults();
         }
 
         public override string SettingsCategory()
@@ -110,51 +93,70 @@ namespace MineraisEMeteoros
             return "MEM_SettingsCategory".Translate();
         }
 
-        // Every string in this window comes from Languages/<lang>/Keyed. The
-        // mod's base language is English; the other languages are translation
-        // layers, never a literal string here.
         public override void DoSettingsWindowContents(Rect inRect)
         {
-            Listing_Standard list = new Listing_Standard();
-            list.Begin(inRect);
+            OreWeightSettings.EnsureInitialized();
+            float contentHeight = 690f + OreWeightSettings.OreDefs.Count * 30f;
+            Rect viewRect = new Rect(0f, 0f, inRect.width - 18f, contentHeight);
+            Widgets.BeginScrollView(inRect, ref settingsScrollPosition, viewRect, true);
 
+            Listing_Standard list = new Listing_Standard();
+            list.Begin(viewRect);
             list.Label("MEM_OreDensityLabel".Translate(
                 ((Settings.multiplicadorMinerio - 1f) * 100f).ToString("F0")));
             list.Label("MEM_OreDensityDesc".Translate());
-            // 11x total generation = 1000% more ore than the vanilla baseline.
             Settings.multiplicadorMinerio = list.Slider(Settings.multiplicadorMinerio, 1f, 11f);
 
             list.GapLine();
+            list.Label("MEM_IndividualOreWeightsTitle".Translate());
+            list.Label("MEM_IndividualOreWeightsDesc".Translate());
+            Rect resetRect = list.GetRect(28f);
+            if (Widgets.ButtonText(resetRect, "MEM_RestoreOreWeights".Translate()))
+                OreWeightSettings.RestoreDefaults();
 
+            List<ThingDef> defs = OreWeightSettings.OreDefs;
+            for (int i = 0; i < defs.Count; i++)
+            {
+                ThingDef def = defs[i];
+                Rect row = list.GetRect(28f);
+                Rect labelRect = new Rect(row.x, row.y, row.width * 0.62f, row.height);
+                Rect fieldRect = new Rect(labelRect.xMax + 6f, row.y, row.width - labelRect.width - 6f, row.height);
+                Widgets.Label(labelRect, def.LabelCap);
+                string buffer;
+                if (!oreWeightBuffers.TryGetValue(def.defName, out buffer))
+                    buffer = OreWeightSettings.GetWeight(def.defName).ToString("0.########", CultureInfo.InvariantCulture);
+                string edited = Widgets.TextField(fieldRect, buffer);
+                if (edited != buffer)
+                {
+                    oreWeightBuffers[def.defName] = edited;
+                    float parsed;
+                    if (float.TryParse(edited, NumberStyles.Float, CultureInfo.InvariantCulture, out parsed)
+                        && !float.IsNaN(parsed) && !float.IsInfinity(parsed))
+                    {
+                        Settings.oreWeights[def.defName] = Mathf.Clamp(parsed, 0f, 1000000f);
+                    }
+                }
+            }
+
+            list.GapLine();
             list.CheckboxLabeled("MEM_MeteoriteFixedInterval".Translate(),
-                ref Settings.meteoroPeriodico,
-                "MEM_MeteoriteFixedIntervalTip".Translate());
-
+                ref Settings.meteoroPeriodico, "MEM_MeteoriteFixedIntervalTip".Translate());
             if (Settings.meteoroPeriodico)
             {
                 list.Label("MEM_MeteoriteIntervalLabel".Translate(
-                    Settings.meteoroDiasMin.ToString("F0"),
-                    MineraisSettings.MeteoroDiasMax.ToString("F0")));
-
+                    Settings.meteoroDiasMin.ToString("F0"), MineraisSettings.MeteoroDiasMax.ToString("F0")));
                 list.Label("MEM_MeteoriteIntervalMin".Translate(Settings.meteoroDiasMin.ToString("F0")));
                 Settings.meteoroDiasMin = Mathf.Round(list.Slider(Settings.meteoroDiasMin, 1f, 120f));
-
                 list.Label("MEM_MeteoriteIntervalMax".Translate(Settings.meteoroDiasMax.ToString("F0")));
                 Settings.meteoroDiasMax = Mathf.Round(list.Slider(Settings.meteoroDiasMax, 1f, 120f));
-
                 list.Label("MEM_MeteoriteIntervalNote".Translate());
             }
 
             list.GapLine();
-
             list.CheckboxLabeled("MEM_MeteoriteAlwaysOre".Translate(),
-                ref Settings.soMeteoroDeMinerio,
-                "MEM_MeteoriteAlwaysOreTip".Translate());
-
+                ref Settings.soMeteoroDeMinerio, "MEM_MeteoriteAlwaysOreTip".Translate());
             list.CheckboxLabeled("MEM_MeteoriteShapeByRarity".Translate(),
-                ref Settings.formatoPorRaridade,
-                "MEM_MeteoriteShapeByRarityTip".Translate());
-
+                ref Settings.formatoPorRaridade, "MEM_MeteoriteShapeByRarityTip".Translate());
             if (Settings.formatoPorRaridade)
             {
                 list.Label("MEM_MeteoriteMainShapeChance".Translate(
@@ -164,7 +166,6 @@ namespace MineraisEMeteoros
             }
 
             list.GapLine();
-
             if (list.ButtonText("MEM_RestoreDefaults".Translate()))
             {
                 Settings.multiplicadorMinerio = 1.25f;
@@ -174,17 +175,15 @@ namespace MineraisEMeteoros
                 Settings.soMeteoroDeMinerio = true;
                 Settings.formatoPorRaridade = true;
                 Settings.chanceFormatoPrincipal = 0.90f;
+                OreWeightSettings.RestoreDefaults();
+                oreWeightBuffers.Clear();
             }
 
             list.End();
+            Widgets.EndScrollView();
             base.DoSettingsWindowContents(inRect);
         }
 
-        // Called when the settings window closes. The meteorite baseChance is a
-        // Def field (not read from the setting at runtime), so it has to be
-        // reapplied here -- otherwise the checkbox would only take effect on the
-        // next boot. The meteorite clock is also re-adjusted, in case the player
-        // shortened the interval with a long countdown already running.
         public override void WriteSettings()
         {
             base.WriteSettings();

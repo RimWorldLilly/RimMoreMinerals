@@ -3,7 +3,7 @@
   <name>RimMoreMinerals</name>
   <author>Antonio</author>
   <packageId>Antonio.MineraisEMeteoros</packageId>
-  <modVersion IgnoreIfNoMatchingField="True">1.0.9</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.1.0</modVersion>
   <supportedVersions>
     <li>1.6</li>
     <li>1.7</li>
@@ -24,21 +24,21 @@
     <li>Ludeon.RimWorld.Anomaly</li>
     <li>Ludeon.RimWorld.Odyssey</li>
   </loadAfter>
-  <description>RimMoreMinerals is an easy-mode quality-of-life mod that hands the player more ore, in two independent ways. Everything is adjustable in Options - Mod settings.
+  <description>RimMoreMinerals is an easy-mode quality-of-life mod that hands the player more ore. Everything is adjustable in Options - Mod settings.
 
-MAP GENERATION - only affects new saves
+MAP GENERATION - only affects newly generated maps
 
-- More ore on the map. The ore deposits placed while a map is generated are made more numerous (default +25%, adjustable up to +1000%). The ratio between ores and the variation by terrain are left exactly as the game intends - only the amount goes up. This applies only to maps generated after the mod is enabled; a map that already exists is not changed.
+- More ore on the map. The number of ore deposits is increased (default +25%, adjustable up to +1000%).
+- Individual ore weights. The original mineableScatterCommonality values are loaded from the active game's Defs and can be edited directly. These are relative weights, not percentages. A value of 0 prevents that ore from being selected during normal map ore generation.
+- The individual weights change the mix of ore types, while the ore density setting changes the total number of deposits. Both settings work together. Existing maps are not modified.
 
 METEORITE SYSTEM - works on any save, including an ongoing one
 
-- Fixed interval. The meteorite impact is taken out of the storyteller's pool of miscellaneous events - where making it more frequent only made every other event rarer - and falls on its own clock, every 15 to 30 days by default.
+- Fixed interval. The meteorite impact is taken out of the storyteller's pool of miscellaneous events and falls on its own clock, every 15 to 30 days by default.
+- Always ore. Every meteorite carries ore, drawn with the game's original relative frequencies.
+- Shape by rarity. Meteorites use a 5-block cross, a 3x3 block, or a 13-block star according to ore rarity.
 
-- Always ore. In vanilla, 40% of meteorites are a lump of plain stone. Here every meteorite carries ore, drawn with the game's own relative frequencies (steel is common, plasteel is rare).
-
-- Shape by rarity. Instead of the 8 to 20 irregular blocks of vanilla, the meteorite lands in one of three shapes - a 5-block cross for uranium, plasteel and gold; a 3x3 block for compacted machinery, silver and jade; a 13-block star for steel. Each ore uses its own shape on 90% of impacts.
-
-Adds no items, buildings or research, and does not redeclare any of the game's defs, so it does not conflict with mods that change rocks, ores or events. Requires Harmony. Safe to add to or remove from an existing save.
+The individual ore settings do not modify ThingDef values and do not affect meteorite ore selection. Requires Harmony. Safe to add to or remove from an existing save.
 
 Available in English, German, Spanish, French, Italian, Portuguese (Brazil), Russian, Japanese, Korean and Simplified Chinese.</description>
 </ModMetaData>

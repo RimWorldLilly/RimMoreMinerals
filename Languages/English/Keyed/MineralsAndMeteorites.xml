@@ -3,6 +3,9 @@
   <MEM_SettingsCategory>RimMoreMinerals</MEM_SettingsCategory>
   <MEM_OreDensityLabel>Ore on the map: +{0}% over normal</MEM_OreDensityLabel>
   <MEM_OreDensityDesc>Only affects maps generated after the change - an existing map is not modified.</MEM_OreDensityDesc>
+  <MEM_IndividualOreWeightsTitle>Individual ore generation weights</MEM_IndividualOreWeightsTitle>
+  <MEM_IndividualOreWeightsDesc>Original game values are loaded automatically. Edit a value directly; 0 disables that ore during map generation. These are relative weights, not percentages. Only newly generated maps are affected.</MEM_IndividualOreWeightsDesc>
+  <MEM_RestoreOreWeights>Restore original ore weights</MEM_RestoreOreWeights>
   <MEM_MeteoriteFixedInterval>Meteorites on a fixed interval (outside the random event pool)</MEM_MeteoriteFixedInterval>
   <MEM_MeteoriteFixedIntervalTip>When on, the meteorite impact leaves the storyteller's list of miscellaneous events, so it no longer steals a turn from other events, and falls on its own on the interval below. When off, it competes in the event pool at the game's original frequency.</MEM_MeteoriteFixedIntervalTip>
   <MEM_MeteoriteIntervalLabel>Interval between meteorites: {0} to {1} days</MEM_MeteoriteIntervalLabel>

@@ -3,18 +3,11 @@
   <name>RimMoreMinerals</name>
   <author>Antonio</author>
   <packageId>Antonio.MineraisEMeteoros</packageId>
-  <modVersion IgnoreIfNoMatchingField="True">1.1.5</modVersion>
-  <supportedVersions>
-    <li>1.6</li>
-    <li>1.7</li>
-  </supportedVersions>
+  <url>https://github.com/RimWorldLilly/RimMoreMinerals</url>
+  <modVersion IgnoreIfNoMatchingField="True">1.1.16</modVersion>
+  <supportedVersions><li>1.6</li><li>1.7</li></supportedVersions>
   <modDependencies>
-    <li>
-      <packageId>brrainz.harmony</packageId>
-      <displayName>Harmony</displayName>
-      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
-      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
-    </li>
+    <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl><downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl></li>
   </modDependencies>
   <loadAfter>
     <li>brrainz.harmony</li>
@@ -24,24 +17,43 @@
     <li>Ludeon.RimWorld.Anomaly</li>
     <li>Ludeon.RimWorld.Odyssey</li>
   </loadAfter>
-  <description>원본 https://steamcommunity.com/sharedfiles/filedetails/?l=koreana&amp;id=3797154955
+  <description>[한국어]
+지도 광맥 생성량, 광석별 출현 가중치, 운석 발생 주기·광석·형태를 조정하는 RimWorld 1.6/1.7 편의성 모드입니다. 모든 설정은 옵션 > 모드 설정 > RimMoreMinerals에서 관리합니다. 원본 Steam 모드: https://steamcommunity.com/sharedfiles/filedetails/?l=koreana&amp;id=3797154955
 
-RimMoreMinerals is a quality-of-life mod that lets you control map ore deposits and meteorites. All options are in Options - Mod settings.
+[지도 광맥 생성 설정 — 새 지도에만 적용]
+• 광맥 개수 배율: 새 지도에 생성되는 광맥 덩어리의 전체 배치 수를 조정합니다. 기본값은 +25%(1.25배), 범위는 바닐라 기준 1배부터 +1000%(11배)입니다. 광맥 한 덩어리의 크기나 광석의 채굴 수량은 바꾸지 않습니다.
+• 광석별 상대 가중치: 광산물 Def의 원래 mineableScatterCommonality 값을 읽어 직접 편집할 수 있습니다. 이 값은 퍼센트가 아닌 상대적 선택 가중치입니다. 0으로 설정하면 일반 지도 광맥 생성 후보에서 제외됩니다. 개별 원래 값 복원도 지원합니다.
+• 두 설정의 역할: 전체 광맥 배율은 광맥 배치 시도 횟수를 조절하고, 광석별 가중치는 각 배치에서 어떤 광석을 선택할지 조절합니다. 두 설정은 함께 작동하지만 서로 다른 값을 바꿉니다.
+• 바닐라 후보 선택 방식, maxValue 제한, forcedDefToScatter 처리는 유지합니다. 원본 ThingDef 값은 수정하지 않으며 기존 지도에도 소급 적용하지 않습니다.
 
-MAP ORE GENERATION - new maps only
+[운석 설정 — 진행 중인 세이브에도 적용]
+• 고정 간격: 운석 발생을 스토리텔러의 기타 사건 가중치 경쟁에서 분리해 독립 타이머로 예약합니다. 기본 주기는 게임 시간 15~30일입니다.
+• 운석은 항상 광석: 바닐라 추첨 결과가 일반 돌인 경우 광석 자원으로 교체합니다.
+• 희귀도별 운석 형태: 광석 종류에 맞춰 우라늄·플라스틸·금은 십자 5개, 압축된 기계·은·옥은 3×3 9개, 강철은 별 모양 13개 형태를 사용합니다. 기본적으로 해당 형태가 90% 확률로 적용됩니다.
+• 지도 광석별 가중치는 운석 광석 추첨에 영향을 주지 않습니다. 운석은 게임 원래 상대 가중치를 사용합니다.
 
-- Ore deposit density: changes the number of mineable ore lumps generated across the map. Default is +25%; the slider ranges from the vanilla amount to +1000%. It changes the number of deposits, not the yield of each lump.
-- Individual ore weights: loads each mineable resource Def's original mineableScatterCommonality value and lets you edit that value directly. These are relative selection weights, not percentages. A value of 0 prevents that resource from being selected by the normal map ore-lump generator.
-- These controls work together: the density slider changes how many ore-lump placements are attempted, while individual weights change which mineable resource is chosen for each placement. Raising one ore's weight changes the mix, not the total number of placements.
-- The original candidate pool, forced-def setting and max-value limit of the vanilla selection method are preserved. Original ThingDef values are not modified. Existing maps are not changed.
+[지원 및 의존성]
+• RimWorld 1.6과 1.7을 지원합니다.
+• Harmony가 필요합니다.
+• 신규 아이템·건물·연구를 추가하지 않습니다.
+• 영어, 독일어, 스페인어, 프랑스어, 이탈리아어, 브라질 포르투갈어, 러시아어, 일본어, 한국어, 중국어 간체 번역을 포함합니다.
 
-METEORITES - also works in ongoing saves
+[English]
+RimMoreMinerals is a quality-of-life mod for RimWorld 1.6 and 1.7 that controls map ore deposits and meteorites. All settings are in Options > Mod Settings > RimMoreMinerals. Original Steam Workshop item: https://steamcommunity.com/sharedfiles/filedetails/?l=koreana&amp;id=3797154955
 
-- Fixed interval: moves MeteoriteImpact out of the storyteller's miscellaneous-event pool and schedules it independently. Default interval is 15 to 30 in-game days.
-- Always ore: replaces a plain-stone meteorite result with an ore resource selected using the game's original relative weights.
-- Shape by rarity: chooses a 5-block cross for uranium, plasteel and gold; a 3x3 group (9 blocks) for compacted machinery, silver and jade; or a 13-block star for steel. The matching shape is used by default 90% of the time.
+[Map ore generation — new maps only]
+• Ore deposit density controls the number of mineable ore lumps generated across a map. Default is +25% (1.25x); the range is 1x vanilla to +1000% (11x). It changes placement count, not the size or yield of each lump.
+• Individual ore weights load each mineable resource Def's original mineableScatterCommonality value. These are relative selection weights, not percentages. A value of zero removes that resource from the normal map ore-lump candidate selection. Each value can be restored individually.
+• The density multiplier changes the number of placement attempts; ore weights change which resource is selected. They work together but affect different parts of generation.
+• Vanilla candidate selection, maxValue limit, and forcedDefToScatter handling are preserved. Original ThingDef fields are not modified, and existing maps are not changed.
 
-The individual map-ore weights do not affect meteorite ore selection. Requires Harmony. The mod adds no items, buildings or research.
+[Meteorites — also works in ongoing saves]
+• Fixed interval separates meteorite events from the storyteller's miscellaneous-event weight pool and schedules them independently. The default interval is 15–30 in-game days.
+• Always ore replaces a plain-stone meteorite result with an ore resource.
+• Shape by rarity selects a 5-block cross for uranium, plasteel, and gold; a 3×3 group (9 blocks) for compacted machinery, silver, and jade; or a 13-block star for steel. The matching shape is used by default 90% of the time.
+• Map ore weights do not affect meteorite ore selection; meteorites use the game's original relative weights.
 
-Languages: English, German, Spanish, French, Italian, Portuguese (Brazil), Russian, Japanese, Korean and Simplified Chinese.</description>
+RimWorld 1.6 and 1.7 are declared supported. Harmony is required. The mod adds no items, buildings, or research. Translations include English, German, Spanish, French, Italian, Brazilian Portuguese, Russian, Japanese, Korean, and Simplified Chinese.
+
+More details &amp; source code: https://github.com/RimWorldLilly/RimMoreMinerals#readme</description>
 </ModMetaData>

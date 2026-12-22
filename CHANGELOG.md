@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.18
+
+- Added attribution for the original Rim More Minerals mod by Antonio (antoniojmalves), including its Nexus Mods source page.
+- Clarified that the Steam Workshop link is a distribution page, separate from the original Nexus Mods source.
+
 ## 1.1.4
 
 Documentation and localisation refresh.

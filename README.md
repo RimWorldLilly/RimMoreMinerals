@@ -1,3 +1,5 @@
+[AI 작업 가이드](AI_WORK_GUIDE.md) | [공통 개발 지침](https://github.com/RimWorldLilly/RimWorldModBase/blob/master/README.MD)
+
 # RimMoreMinerals
 
 **RimWorld 편의성 모드.** 새로 생성하는 지도의 광맥 개수와 광석별 출현 가중치, 운석 발생 주기·광석·형태를 설정할 수 있습니다.
@@ -5,6 +7,12 @@
 - PackageId: `Antonio.MineraisEMeteoros` (기존 설정 및 세이브 호환성을 위해 유지)
 - Harmony: `brrainz.harmony`
 - 설정 위치: **옵션 → 모드 설정 → RimMoreMinerals**
+
+## 원본 및 출처
+
+- 원본 모드: **Rim More Minerals** — 원작자 **Antonio (antoniojmalves)** ([Nexus Mods 원본 페이지](https://www.nexusmods.com/rimworld/mods/787)).
+- 이 저장소는 원작을 바탕으로 유지·개선한 버전입니다. 원작자와 원본 모드를 식별할 수 있도록 출처를 명시합니다.
+- [Steam Workshop 배포 페이지](https://steamcommunity.com/sharedfiles/filedetails/?l=koreana&id=3797154955)
 
 ## 기능
 

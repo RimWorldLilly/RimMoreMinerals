@@ -5,7 +5,7 @@
   <packageId>Antonio.MineraisEMeteoros</packageId>
   <url>https://github.com/RimWorldLilly/RimMoreMinerals</url>
   <modIconPath>Lilly_64</modIconPath>
-  <modVersion IgnoreIfNoMatchingField="True">1.1.17</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.1.18</modVersion>
   <supportedVersions><li>1.6</li><li>1.7</li></supportedVersions>
   <modDependencies>
     <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl><downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl></li>
@@ -19,7 +19,8 @@
     <li>Ludeon.RimWorld.Odyssey</li>
   </loadAfter>
   <description>[한국어]
-지도 광맥 생성량, 광석별 출현 가중치, 운석 발생 주기·광석·형태를 조정하는 RimWorld 1.6/1.7 편의성 모드입니다. 모든 설정은 옵션 > 모드 설정 > RimMoreMinerals에서 관리합니다. 원본 Steam 모드: https://steamcommunity.com/sharedfiles/filedetails/?l=koreana&amp;id=3797154955
+지도 광맥 생성량, 광석별 출현 가중치, 운석 발생 주기·광석·형태를 조정하는 RimWorld 1.6/1.7 편의성 모드입니다. 모든 설정은 옵션 > 모드 설정 > RimMoreMinerals에서 관리합니다. 원작 모드: Rim More Minerals — Antonio (antoniojmalves). Nexus Mods: https://www.nexusmods.com/rimworld/mods/787
+Steam Workshop 배포 페이지: https://steamcommunity.com/sharedfiles/filedetails/?l=koreana&amp;id=3797154955
 
 [지도 광맥 생성 설정 — 새 지도에만 적용]
 • 광맥 개수 배율: 새 지도에 생성되는 광맥 덩어리의 전체 배치 수를 조정합니다. 기본값은 +25%(1.25배), 범위는 바닐라 기준 1배부터 +1000%(11배)입니다. 광맥 한 덩어리의 크기나 광석의 채굴 수량은 바꾸지 않습니다.
@@ -40,7 +41,8 @@
 • 영어, 독일어, 스페인어, 프랑스어, 이탈리아어, 브라질 포르투갈어, 러시아어, 일본어, 한국어, 중국어 간체 번역을 포함합니다.
 
 [English]
-RimMoreMinerals is a quality-of-life mod for RimWorld 1.6 and 1.7 that controls map ore deposits and meteorites. All settings are in Options > Mod Settings > RimMoreMinerals. Original Steam Workshop item: https://steamcommunity.com/sharedfiles/filedetails/?l=koreana&amp;id=3797154955
+RimMoreMinerals is a quality-of-life mod for RimWorld 1.6 and 1.7 that controls map ore deposits and meteorites. All settings are in Options > Mod Settings > RimMoreMinerals. Original mod: Rim More Minerals by Antonio (antoniojmalves). Nexus Mods: https://www.nexusmods.com/rimworld/mods/787
+Steam Workshop page: https://steamcommunity.com/sharedfiles/filedetails/?l=koreana&amp;id=3797154955
 
 [Map ore generation — new maps only]
 • Ore deposit density controls the number of mineable ore lumps generated across a map. Default is +25% (1.25x); the range is 1x vanilla to +1000% (11x). It changes placement count, not the size or yield of each lump.

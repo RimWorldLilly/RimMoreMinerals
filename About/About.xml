@@ -5,7 +5,7 @@
   <packageId>Antonio.MineraisEMeteoros</packageId>
   <url>https://github.com/RimWorldLilly/RimMoreMinerals</url>
   <modIconPath>Lilly_64</modIconPath>
-  <modVersion IgnoreIfNoMatchingField="True">1.1.18</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.1.19</modVersion>
   <supportedVersions><li>1.6</li><li>1.7</li></supportedVersions>
   <modDependencies>
     <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl><downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl></li>
@@ -58,5 +58,19 @@ Steam Workshop page: https://steamcommunity.com/sharedfiles/filedetails/?l=korea
 
 RimWorld 1.6 and 1.7 are declared supported. Harmony is required. The mod adds no items, buildings, or research. Translations include English, German, Spanish, French, Italian, Brazilian Portuguese, Russian, Japanese, Korean, and Simplified Chinese.
 
-More details &amp; source code: https://github.com/RimWorldLilly/RimMoreMinerals#readme</description>
+More details &amp; source code: https://github.com/RimWorldLilly/RimMoreMinerals#readme
+
+[원작 및 라이선스]
+원작자: Antonio (antoniojmalves)
+원작 저작권: Copyright (c) 2026 Antonio (antoniojmalves)
+라이선스: MIT License
+후속 유지보수: Lilly
+라이선스 전문: https://github.com/RimWorldLilly/RimMoreMinerals/blob/main/LICENSE
+
+[Original Work & License]
+Original author: Antonio (antoniojmalves)
+Original copyright: Copyright (c) 2026 Antonio (antoniojmalves)
+License: MIT License
+Subsequent maintenance: Lilly
+Full license text: https://github.com/RimWorldLilly/RimMoreMinerals/blob/main/LICENSE</description>
 </ModMetaData>

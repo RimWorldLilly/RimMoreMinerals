@@ -1,3 +1,6 @@
+v1.1.20
+- [수정/About XML] MIT 라이선스 영문 제목의 앰퍼샌드를 XML 이스케이프 처리
+
 v1.1.19
 - [문서/About] 원작자 Antonio, 원본 저작권, MIT License 및 LICENSE 링크를 한국어·영어로 명시. Lilly의 후속 유지보수와 원작 권리를 구분
 

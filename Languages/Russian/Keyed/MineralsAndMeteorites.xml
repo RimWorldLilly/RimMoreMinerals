@@ -19,4 +19,10 @@
   <MEM_MeteoriteShapeByRarityTip>В оригинале метеорит состоит из 8-20 блоков неправильной формы. Когда включено, он принимает одну из трёх фиксированных форм: крест (5 блоков) для урана, пластостали и золота; 3x3 (9 блоков) для спрессованных механизмов, серебра и нефрита; звезда (13 блоков) для стали.</MEM_MeteoriteShapeByRarityTip>
   <MEM_MeteoriteMainShapeChance>Шанс подходящей формы: {0}% (остальные две делят оставшиеся {1}%)</MEM_MeteoriteMainShapeChance>
   <MEM_RestoreDefaults>Сбросить настройки</MEM_RestoreDefaults>
+
+  <MEM_MaxOreDensityMultiplier>Максимальный множитель плотности руды</MEM_MaxOreDensityMultiplier>
+  <MEM_MaxIndividualOreWeight>Максимальный вес отдельной руды</MEM_MaxIndividualOreWeight>
+  <MEM_MaxMeteorIntervalDays>Максимальный интервал между метеоритами (дни)</MEM_MaxMeteorIntervalDays>
+  <MEM_MinMainShapeChance>Минимальная вероятность основной формы</MEM_MinMainShapeChance>
+  <MEM_MeteorRetryDelayTicks>Задержка перед повторной попыткой метеорита (тики)</MEM_MeteorRetryDelayTicks>
 </LanguageData>

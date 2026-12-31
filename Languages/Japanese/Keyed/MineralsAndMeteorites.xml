@@ -19,4 +19,10 @@
   <MEM_MeteoriteShapeByRarityTip>バニラでは隕石は8〜20ブロックの不規則な塊です。有効にすると、3種類の固定形状のいずれかになります。十字（5ブロック）はウラン・プラスチール・金、3x3（9ブロック）は圧縮された機械・銀・翡翠、星形（13ブロック）は鋼鉄です。</MEM_MeteoriteShapeByRarityTip>
   <MEM_MeteoriteMainShapeChance>対応する形になる確率: {0}%（残りの{1}%を他の2つで分け合います）</MEM_MeteoriteMainShapeChance>
   <MEM_RestoreDefaults>初期設定に戻す</MEM_RestoreDefaults>
+
+  <MEM_MaxOreDensityMultiplier>鉱脈密度倍率の上限</MEM_MaxOreDensityMultiplier>
+  <MEM_MaxIndividualOreWeight>個別鉱石の重み上限</MEM_MaxIndividualOreWeight>
+  <MEM_MaxMeteorIntervalDays>隕石イベントの最大間隔（日）</MEM_MaxMeteorIntervalDays>
+  <MEM_MinMainShapeChance>主形状の最小確率</MEM_MinMainShapeChance>
+  <MEM_MeteorRetryDelayTicks>隕石イベントの再試行待機時間（tick）</MEM_MeteorRetryDelayTicks>
 </LanguageData>

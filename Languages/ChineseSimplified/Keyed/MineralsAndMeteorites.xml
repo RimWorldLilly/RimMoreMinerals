@@ -19,4 +19,10 @@
   <MEM_MeteoriteShapeByRarityTip>原版陨石由 8 到 20 个不规则方块组成。启用后，它会呈现三种固定形状之一：十字（5 块）对应铀、玻璃钢和黄金；3x3（9 块）对应压缩机械、白银和玉石；星形（13 块）对应钢铁。</MEM_MeteoriteShapeByRarityTip>
   <MEM_MeteoriteMainShapeChance>对应形状出现的几率：{0}%（其余两种形状平分剩下的 {1}%）</MEM_MeteoriteMainShapeChance>
   <MEM_RestoreDefaults>恢复默认设置</MEM_RestoreDefaults>
+
+  <MEM_MaxOreDensityMultiplier>矿脉密度倍率上限</MEM_MaxOreDensityMultiplier>
+  <MEM_MaxIndividualOreWeight>单种矿石权重上限</MEM_MaxIndividualOreWeight>
+  <MEM_MaxMeteorIntervalDays>陨石事件最大间隔（天）</MEM_MaxMeteorIntervalDays>
+  <MEM_MinMainShapeChance>主要陨石形状的最低概率</MEM_MinMainShapeChance>
+  <MEM_MeteorRetryDelayTicks>陨石事件重试等待时间（刻）</MEM_MeteorRetryDelayTicks>
 </LanguageData>

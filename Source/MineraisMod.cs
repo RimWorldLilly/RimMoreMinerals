@@ -161,6 +161,14 @@ namespace MineraisEMeteoros
             list.Label("MEM_IndividualOreWeightsDesc".Translate());
             DrawFloatInput(list, "MEM_MaxIndividualOreWeight".Translate(),
                 ref Settings.maxIndividualOreWeight, ref maxOreWeightBuffer, 0.01f, 1000000000f);
+            foreach (string defName in new List<string>(Settings.oreWeights.Keys))
+            {
+                if (Settings.oreWeights[defName] > Settings.maxIndividualOreWeight)
+                {
+                    Settings.oreWeights[defName] = Settings.maxIndividualOreWeight;
+                    oreWeightBuffers.Remove(defName);
+                }
+            }
             Rect resetRect = list.GetRect(28f);
             if (Widgets.ButtonText(resetRect, "MEM_RestoreOreWeights".Translate()))
             {
@@ -204,6 +212,10 @@ namespace MineraisEMeteoros
                 list.Label("MEM_MeteoriteIntervalMin".Translate(Settings.meteoroDiasMin.ToString("F0")));
                 DrawFloatInput(list, "MEM_MaxMeteorIntervalDays".Translate(),
                     ref Settings.maxMeteorIntervalDays, ref maxMeteorIntervalBuffer, 1f, 5000f);
+                Settings.meteoroDiasMin = Mathf.Clamp(
+                    Settings.meteoroDiasMin, 1f, Settings.maxMeteorIntervalDays);
+                Settings.meteoroDiasMax = Mathf.Clamp(
+                    Settings.meteoroDiasMax, Settings.meteoroDiasMin, Settings.maxMeteorIntervalDays);
                 Settings.meteoroDiasMin = Mathf.Round(list.Slider(
                     Settings.meteoroDiasMin, 1f, Settings.maxMeteorIntervalDays));
                 list.Label("MEM_MeteoriteIntervalMax".Translate(Settings.meteoroDiasMax.ToString("F0")));

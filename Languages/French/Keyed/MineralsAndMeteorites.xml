@@ -19,4 +19,10 @@
   <MEM_MeteoriteShapeByRarityTip>Dans le jeu de base, une météorite compte de 8 à 20 blocs de forme irrégulière. Si activé, elle prend l'une de trois formes fixes : une croix (5 blocs) pour l'uranium, le placier et l'or ; un 3x3 (9 blocs) pour la machinerie compactée, l'argent et le jade ; une étoile (13 blocs) pour l'acier.</MEM_MeteoriteShapeByRarityTip>
   <MEM_MeteoriteMainShapeChance>Chance d'obtenir la forme correspondante : {0}% (les deux autres se partagent les {1}% restants)</MEM_MeteoriteMainShapeChance>
   <MEM_RestoreDefaults>Rétablir les valeurs par défaut</MEM_RestoreDefaults>
+
+  <MEM_MaxOreDensityMultiplier>Multiplicateur maximal de densité des filons</MEM_MaxOreDensityMultiplier>
+  <MEM_MaxIndividualOreWeight>Poids maximal d'un minerai individuel</MEM_MaxIndividualOreWeight>
+  <MEM_MaxMeteorIntervalDays>Intervalle maximal entre météorites (jours)</MEM_MaxMeteorIntervalDays>
+  <MEM_MinMainShapeChance>Probabilité minimale de la forme principale</MEM_MinMainShapeChance>
+  <MEM_MeteorRetryDelayTicks>Délai avant une nouvelle tentative de météorite (ticks)</MEM_MeteorRetryDelayTicks>
 </LanguageData>

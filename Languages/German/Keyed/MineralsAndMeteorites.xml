@@ -19,4 +19,10 @@
   <MEM_MeteoriteShapeByRarityTip>Im Original hat ein Meteorit 8 bis 20 Blöcke in unregelmäßiger Form. Wenn aktiv, nimmt er eine von drei festen Formen an: ein Kreuz (5 Blöcke) für Uran, Plastahl und Gold; ein 3x3 (9 Blöcke) für verdichtete Maschinen, Silber und Jade; ein Stern (13 Blöcke) für Stahl.</MEM_MeteoriteShapeByRarityTip>
   <MEM_MeteoriteMainShapeChance>Chance auf die passende Form: {0}% (die anderen beiden teilen sich die restlichen {1}%)</MEM_MeteoriteMainShapeChance>
   <MEM_RestoreDefaults>Standardwerte wiederherstellen</MEM_RestoreDefaults>
+
+  <MEM_MaxOreDensityMultiplier>Maximaler Erzvorkommen-Dichtefaktor</MEM_MaxOreDensityMultiplier>
+  <MEM_MaxIndividualOreWeight>Maximales Gewicht eines einzelnen Erzes</MEM_MaxIndividualOreWeight>
+  <MEM_MaxMeteorIntervalDays>Maximaler Meteoritenabstand (Tage)</MEM_MaxMeteorIntervalDays>
+  <MEM_MinMainShapeChance>Minimale Wahrscheinlichkeit der Hauptform</MEM_MinMainShapeChance>
+  <MEM_MeteorRetryDelayTicks>Wartezeit bis zum nächsten Meteoritenversuch (Ticks)</MEM_MeteorRetryDelayTicks>
 </LanguageData>

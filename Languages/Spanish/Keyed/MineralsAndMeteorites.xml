@@ -19,4 +19,10 @@
   <MEM_MeteoriteShapeByRarityTip>En el juego original, un meteorito tiene de 8 a 20 bloques con forma irregular. Si está activo, adopta una de tres formas fijas: una cruz (5 bloques) para uranio, plastanio y oro; un 3x3 (9 bloques) para maquinaria compactada, plata y jade; una estrella (13 bloques) para acero.</MEM_MeteoriteShapeByRarityTip>
   <MEM_MeteoriteMainShapeChance>Probabilidad de la forma correspondiente: {0}% (las otras dos se reparten el {1}% restante)</MEM_MeteoriteMainShapeChance>
   <MEM_RestoreDefaults>Restaurar valores por defecto</MEM_RestoreDefaults>
+
+  <MEM_MaxOreDensityMultiplier>Multiplicador máximo de densidad de vetas</MEM_MaxOreDensityMultiplier>
+  <MEM_MaxIndividualOreWeight>Peso máximo de cada mineral</MEM_MaxIndividualOreWeight>
+  <MEM_MaxMeteorIntervalDays>Intervalo máximo entre meteoritos (días)</MEM_MaxMeteorIntervalDays>
+  <MEM_MinMainShapeChance>Probabilidad mínima de la forma principal</MEM_MinMainShapeChance>
+  <MEM_MeteorRetryDelayTicks>Espera antes de reintentar el meteorito (ticks)</MEM_MeteorRetryDelayTicks>
 </LanguageData>

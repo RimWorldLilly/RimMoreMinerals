@@ -19,4 +19,10 @@
   <MEM_MeteoriteShapeByRarityTip>바닐라에서 운석은 8~20개의 불규칙한 블록입니다. 켜면 세 가지 고정 모양 중 하나가 됩니다. 십자(5블록)는 우라늄, 플라스틸, 금. 3x3(9블록)은 압축된 기계, 은, 옥. 별(13블록)은 강철입니다.</MEM_MeteoriteShapeByRarityTip>
   <MEM_MeteoriteMainShapeChance>해당 모양이 나올 확률: {0}% (나머지 두 모양이 남은 {1}%를 나눠 가짐)</MEM_MeteoriteMainShapeChance>
   <MEM_RestoreDefaults>기본값 복원</MEM_RestoreDefaults>
+
+  <MEM_MaxOreDensityMultiplier>광맥 생성량 최대 배율</MEM_MaxOreDensityMultiplier>
+  <MEM_MaxIndividualOreWeight>개별 광석 가중치 최대값</MEM_MaxIndividualOreWeight>
+  <MEM_MaxMeteorIntervalDays>운석 발생 최대 간격(일)</MEM_MaxMeteorIntervalDays>
+  <MEM_MinMainShapeChance>주요 운석 형태의 최소 확률</MEM_MinMainShapeChance>
+  <MEM_MeteorRetryDelayTicks>운석 발생 실패 후 재시도 대기 시간(틱)</MEM_MeteorRetryDelayTicks>
 </LanguageData>

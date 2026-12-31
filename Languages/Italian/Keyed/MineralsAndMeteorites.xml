@@ -19,4 +19,10 @@
   <MEM_MeteoriteShapeByRarityTip>Nel gioco base un meteorite ha da 8 a 20 blocchi di forma irregolare. Se attivo, assume una di tre forme fisse: una croce (5 blocchi) per uranio, plastacciaio e oro; un 3x3 (9 blocchi) per macchinari compattati, argento e giada; una stella (13 blocchi) per l'acciaio.</MEM_MeteoriteShapeByRarityTip>
   <MEM_MeteoriteMainShapeChance>Probabilità della forma corrispondente: {0}% (le altre due si dividono il {1}% restante)</MEM_MeteoriteMainShapeChance>
   <MEM_RestoreDefaults>Ripristina i valori predefiniti</MEM_RestoreDefaults>
+
+  <MEM_MaxOreDensityMultiplier>Moltiplicatore massimo della densità dei filoni</MEM_MaxOreDensityMultiplier>
+  <MEM_MaxIndividualOreWeight>Peso massimo del singolo minerale</MEM_MaxIndividualOreWeight>
+  <MEM_MaxMeteorIntervalDays>Intervallo massimo tra meteoriti (giorni)</MEM_MaxMeteorIntervalDays>
+  <MEM_MinMainShapeChance>Probabilità minima della forma principale</MEM_MinMainShapeChance>
+  <MEM_MeteorRetryDelayTicks>Attesa prima di un nuovo tentativo del meteorite (tick)</MEM_MeteorRetryDelayTicks>
 </LanguageData>

@@ -28,11 +28,6 @@ namespace MineraisEMeteoros
         // of the mod). The first FinalizeInit resolves it.
         private int ticksAteProximo = -1;
 
-        // When the cycle is due but the meteorite cannot fall right now (no
-        // colony map loaded, event refused by the game itself), retry in one
-        // in-game hour instead of burning the whole cycle.
-        private const int TicksDeNovaTentativa = 2500;
-
         public MeteoroAgendado(Game game)
         {
         }
@@ -63,7 +58,7 @@ namespace MineraisEMeteoros
             if (ticksAteProximo > 0) return;
 
             if (Disparar()) Reagendar();
-            else ticksAteProximo = TicksDeNovaTentativa;
+            else ticksAteProximo = MineraisSettings.MeteorRetryDelayTicks;
         }
 
         // Called when the player closes the settings window. Without this,

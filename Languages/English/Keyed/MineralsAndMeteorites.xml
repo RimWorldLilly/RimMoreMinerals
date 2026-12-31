@@ -19,4 +19,10 @@
   <MEM_MeteoriteShapeByRarityTip>In vanilla a meteorite has 8 to 20 blocks in an irregular blob. When on, it takes one of three fixed shapes: a cross (5 blocks) for uranium, plasteel and gold; a 3x3 (9 blocks) for compacted machinery, silver and jade; a star (13 blocks) for steel.</MEM_MeteoriteShapeByRarityTip>
   <MEM_MeteoriteMainShapeChance>Chance of the matching shape: {0}% (the other two split the remaining {1}%)</MEM_MeteoriteMainShapeChance>
   <MEM_RestoreDefaults>Restore defaults</MEM_RestoreDefaults>
+
+  <MEM_MaxOreDensityMultiplier>Maximum ore density multiplier</MEM_MaxOreDensityMultiplier>
+  <MEM_MaxIndividualOreWeight>Maximum individual ore weight</MEM_MaxIndividualOreWeight>
+  <MEM_MaxMeteorIntervalDays>Maximum meteorite interval (days)</MEM_MaxMeteorIntervalDays>
+  <MEM_MinMainShapeChance>Minimum chance for the main meteorite shape</MEM_MinMainShapeChance>
+  <MEM_MeteorRetryDelayTicks>Meteorite retry delay (ticks)</MEM_MeteorRetryDelayTicks>
 </LanguageData>

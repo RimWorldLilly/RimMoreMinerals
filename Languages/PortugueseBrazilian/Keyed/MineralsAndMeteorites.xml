@@ -19,4 +19,10 @@
   <MEM_MeteoriteShapeByRarityTip>No vanilla o meteoro tem de 8 a 20 blocos, em formato irregular. Ligado, ele assume um de três formatos fixos: cruz (5 blocos) para urânio, plaço e ouro; 3x3 (9 blocos) para maquinário compactado, prata e jade; estrela (13 blocos) para aço.</MEM_MeteoriteShapeByRarityTip>
   <MEM_MeteoriteMainShapeChance>Chance do formato correspondente: {0}% (os outros dois dividem os {1}% restantes)</MEM_MeteoriteMainShapeChance>
   <MEM_RestoreDefaults>Restaurar padrões</MEM_RestoreDefaults>
+
+  <MEM_MaxOreDensityMultiplier>Multiplicador máximo de densidade dos minérios</MEM_MaxOreDensityMultiplier>
+  <MEM_MaxIndividualOreWeight>Peso máximo de cada minério</MEM_MaxIndividualOreWeight>
+  <MEM_MaxMeteorIntervalDays>Intervalo máximo entre meteoritos (dias)</MEM_MaxMeteorIntervalDays>
+  <MEM_MinMainShapeChance>Chance mínima da forma principal</MEM_MinMainShapeChance>
+  <MEM_MeteorRetryDelayTicks>Espera para tentar novamente o meteorito (ticks)</MEM_MeteorRetryDelayTicks>
 </LanguageData>
